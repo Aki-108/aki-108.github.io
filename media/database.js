@@ -3968,6 +3968,10 @@ var database = [
 
 ["audiobook", ["Die drei ??? 135: Fluch des Piraten"], "2007", ["2026 11 10"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
 
+["audiobook", ["Die drei ??? 137: Pfad der Angst"], "2007", [["2026 11 10", "2026 11 11"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["audiobook", ["Die drei ??? 138: Die geheime Treppe"], "2007", [["2026 11 13", "2026 11 16"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
 ["film", ["A.I. Artificial Intelligence", "A.I.: Künstliche Intelligenz"], "2001", ["2026 11 14"], 5, ["ger"], ["adventure", "drama", "sci-fi"], [], ["Netflix"], ["Steven Spielberg"], ["Haley Joel Osment", "Sam Robards", "Jude Law", "William Hurt", "Ken Leung"], "https://64.media.tumblr.com/a5f87cb6310b23a2fbebebfaed4c497c/e69f35e3184e93a0-a3/s250x400/cce97f87af9f667006a800e54e46f7fdb240ab13.jpg"],
 
 ["film", ["Far and Away", "In einem fernen Land"], "1992", ["2026 11 14"], 6, ["ger"], ["adventure", "drama", "romance"], [], ["Netflix"], ["Ron Howard"], ["Tom Cruise", "Nicole Kidman", "Brendan Gleeson"], "https://64.media.tumblr.com/6b5bae873a5d9f705ae8bc97a726253d/5626a6519e898b0e-a7/s250x400/d361e79192523a4ed94ae70ecbf29d2fb9a150d2.jpg"],
@@ -3979,6 +3983,12 @@ var database = [
 ["film", ["Collateral"], "2004", ["2026 11 15"], 6, ["ger"], ["action", "crime", "drama"], [], ["Netflix"], ["Michael Mann"], ["Tom Cruise", "Jamie Foxx", "Jada Pinkett Smith", "Mark Ruffalo", "Peter Berg", "Bruce McGill", "Barry Shabaka Henley"], "https://64.media.tumblr.com/f4fa73b553ad5ed78dfd62a2e68e6578/9755d6683e3f1436-6c/s250x400/bbee478366bb8ff79d2213ddd6b9b1b651ba3461.jpg"],
 
 ["film", ["Demon Slayer - The Movie: Infinity Castle", "Demon Slayer - The Movie: Infinity Castle", "Kimetsu no Yaiba Movie 1: Mugenjou-hen - Akaza Sairai"], "2025", ["2026 11 18"], 4, ["ger"], ["anime", "action", "adventure"], ["bini", "nico"], [], ["Hikaru Kondô", "Haruo Sotozaki"], [], "https://64.media.tumblr.com/1ad44179296cfa02245f0f193c157084/147c2ce2d1a3452d-0f/s250x400/cbb991a05dff370a57ea52e8fb00dc36f486c6be.jpg"],
+
+["audiobook", ["Die drei ??? 139: Das Geheimnis der Diva"], "2008", [["2026 11 20", "2026 11 22"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["audiobook", ["Die drei ??? 140: Stadt der Vampire"], "2008", [["2026 11 23", "2026 11 25"]], 8, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["audiobook", ["Die drei ??? 141: und die Fußball-Falle"], "2008", [["2026 11 26", "2026 11 27"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
 
 ["film", ["The Hunger Games: Sunrise on the Reaping", "Die Tribute von Panem: Sunrise on the Reaping"], "2026", ["2026 11 28"], 7, ["ger"], ["action", "adventure"], ["bini"], ["Kino", "Hunger Games"], ["Francis Lawrence"], ["Mckenna Grace", "Glenn Close", "Jesse Plemons", "Kieran Culkin", "Ralph Fiennes", "Maya Hawke", "Kelvin Harrison Jr.", "Elle Fanning", "Woody Harrelson", "Jennifer Lawrence", "Josh Hutcherson"], "https://64.media.tumblr.com/dabd2dc4d3c7e8b5d2fe4747bbd66e62/1ee6128901c26f60-dc/s250x400/64349509b5d6505df4e2226b6d41014f8c0da990.jpg"]
 
