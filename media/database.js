@@ -1776,7 +1776,7 @@ var database = [
 
 ["audiobook", ["Heidi: How She Used What She Learned", "Heidi kann brauchen, was es gelernt hat"], "1881", [["2021 05 04", "2021 05 12"]], 7, ["ger"], [], [], ["Heidi"], ["Johanna Spyri"], [], "https://64.media.tumblr.com/01ff53df23c1d35e5d83ac71b256a809/3fa1395d25de81ca-3e/s250x400/8d3ef86be09fdac244e00f7dbf3ffbc7600629a7.jpg" /*https://64.media.tumblr.com/a20e9525e5ead1685c89f62ba6a0b0bd/d9482dfd9d661a05-1c/s400x600/a2ec6a7e21ceaac99d675673f5b6617a53d17eb7.jpg*/],
 
-["film", ["The Trial of the Chicago 7"], "2020", ["2021 04 16"], 6, ["ger"], ["drama", "history"], [], ["Netflix"], ["Aaron Sorkin"], ["Eddie Redmayne", "Alex Sharp", "Sacha Baron Cohen", "Jeremy Strong", "John Carroll Lynch", "Yahya Abdul-Mateen II", "Mark Rylance", "Joseph Gordon-Levitt", "Frank Langella", "John Doman", "Caitlin FitzGerald", "Michael Keaton"], "https://64.media.tumblr.com/b05681100ee6f2190973b9054e8816e7/01d0c955e4ab05e6-4d/s250x400/dc08b4523dc05709dfaf6955a9e20d181ebf7431.jpg"],
+["film", ["The Trial of the Chicago 7"], "2020", ["2021 04 16"], 6, ["ger"], ["drama", "history"], [], ["Netflix"], ["Aaron Sorkin"], ["Eddie Redmayne", "Alex Sharp", "Sacha Baron Cohen", "Jeremy Strong", "John Carroll Lynch", "Yahya Abdul-Mateen II", "Mark Rylance", "Joseph Gordon-Levitt", "Frank Langella", "John Doman", "Caitlin FitzGerald", "Michael Keaton", "Kelvin Harrison Jr."], "https://64.media.tumblr.com/b05681100ee6f2190973b9054e8816e7/01d0c955e4ab05e6-4d/s250x400/dc08b4523dc05709dfaf6955a9e20d181ebf7431.jpg"],
 
 ["film", ["Girls On Top 2", "Mädchen Mädchen 2"], "2004", ["2021 04 17"], 5, ["ger"], ["comedy", "romance"], [], ["Netflix", "bby"], ["Peter Gersina"], ["Diana Amft", "Karoline Herfurth", "Max Riemelt", "Florian David Fitz", "Tom Beck", "Jasmin Gerat"], "https://64.media.tumblr.com/b14c241af194d109cd1a9ad8e6bd4731/3068075a65c57590-22/s250x400/7cb07b60767f82fcfe76ad4b5dd09f8a134752dd.jpg"],
 
@@ -2860,7 +2860,7 @@ var database = [
 
 ["film", ["White Noise", "Weißes Rauschen"], "2022", ["2024 01 02"], 5, ["ger"], ["comedy", "drama"], [], ["Netflix"], ["Noah Baumbach"], ["Don Cheadle", "Adam Driver", "Greta Gerwig", "Raffey Cassidy", "Bill Camp"], "https://64.media.tumblr.com/916c77f9a2c34d4685b8a9bc09de8e14/c893acd7b3493dba-7d/s250x400/d68d629d27cf7104fc0970eec8f6bb86d1139159.jpg"],
 
-["film", ["Mudbound"], "2017", ["2024 01 04"], 7, ["ger"], ["drama", "war"], [], ["Netflix"], ["Dee Rees"], ["Carey Mulligan", "Jonathan Banks", "Garrett Hedlund", "Dylan Arnold"], "https://64.media.tumblr.com/a280d79aba676214e7442695b07078bb/bf58dbc204c20552-11/s250x400/64158a5d12a61eb912bdea07f2c7850dd10172b5.jpg"],
+["film", ["Mudbound"], "2017", ["2024 01 04"], 7, ["ger"], ["drama", "war"], [], ["Netflix"], ["Dee Rees"], ["Carey Mulligan", "Jonathan Banks", "Garrett Hedlund", "Dylan Arnold", "Kelvin Harrison Jr."], "https://64.media.tumblr.com/a280d79aba676214e7442695b07078bb/bf58dbc204c20552-11/s250x400/64158a5d12a61eb912bdea07f2c7850dd10172b5.jpg"],
 
 ["series", ["Bodies"], "2023", [["2024 01 05", "2024 01 13", "S1"]], 6, ["ger"], ["crime", "drama"], [], ["Netflix"], ["Si Spencer", "Paul Tomalin"], ["Stephen Graham"], "https://64.media.tumblr.com/58873ac18641b2fb44695740f58ef551/1f83ebb6dafa459c-a7/s250x400/be1c1a0faece211e6424f5d92edb9f73741385bd.jpg"],
 
@@ -3306,7 +3306,7 @@ var database = [
 
 ["audiobook", ["Julie Jewels - Perlenschein und Wahrheitszauber"], "2018", [["2025 07 11", "2025 07 13"]], 4, ["ger"], ["young adult"], ["bini", "je"], ["bibliothek"], ["Marion Meister"], ["Nana Spier"], "https://64.media.tumblr.com/0740e815fc1f25c8e3ff6cf4178cb730/9b897db4b1195b3d-2f/s250x400/e071610651a63f6c757b0a493f50ef2a4e3fd578.jpg"],
 
-["film", ["O'Dessa"], "2025", ["2025 07 12"], 5, ["ger"], ["drama", "music", "musical"], [], ["Netflix"], ["Geremy Jasper"], ["Sadie Sink", "Regina Hall"], "https://64.media.tumblr.com/17e4a56283ac1b8c7d2bac60b619c460/899d05df0a3213e4-16/s250x400/ec407c026637bdf2f843bc576f86800677b18be2.jpg"],
+["film", ["O'Dessa"], "2025", ["2025 07 12"], 5, ["ger"], ["drama", "music", "musical"], [], ["Netflix"], ["Geremy Jasper"], ["Sadie Sink", "Regina Hall", "Kelvin Harrison Jr."], "https://64.media.tumblr.com/17e4a56283ac1b8c7d2bac60b619c460/899d05df0a3213e4-16/s250x400/ec407c026637bdf2f843bc576f86800677b18be2.jpg"],
 
 ["audiobook", ["Julie Jewels - Silberglanz und Liebesbann"], "2018", [["2025 07 13", "2025 07 17"]], 4, ["ger"], ["young adult"], ["bini", "je"], ["bibliothek"], ["Marion Meister"], ["Nana Spier"], "https://64.media.tumblr.com/0151064f8660f3caacdfd0b6499a7f4d/08e33b5f53ef1cef-17/s250x400/971cfb200e21e25136a7050bb221b89b99885ff9.jpg"],
 
@@ -3954,6 +3954,8 @@ var database = [
 
 ["audiobook", ["Die drei ??? 134: Der tote Mönch"], "2007", ["2026 11 04"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
 
+["audiobook", ["Die drei ??? 136: und das versunkene Dorf"], "2007", [["2026 11 04", "2026 11 10"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
 ["film", ["Scream", "Scream - Schrei!"], "1996", ["2026 11 05"], 8, ["ger"], ["horror", "mystery"], [], ["Netflix"], ["Wes Craven"], ["Drew Barrymore", "Neve Campbell", "Skeet Ulrich", "Courteney Cox", "Matthew Lillard", "Liev Schreiber"], "https://64.media.tumblr.com/07e8fdef46c4e9fa13fc5010f43bab3d/d8f9c4dd6295d72f-3b/s250x400/937da21ae9768abe18825193504c2180fceabc8b.jpg"],
 
 ["film", ["Scream 2"], "1997", ["2026 11 05"], 6, ["ger"], ["horror", "mystery"], [], ["Netflix"], ["Wes Craven"], ["Jada Pinkett Smith", "Heather Graham", "Neve Campbell", "Liev Schreiber", "Sarah Michelle Gellar", "Timothy Olyphant", "Jerry O'Connell", "Courteney Cox", "Laurie Metcalf", "Tori Spelling", "Luke Wilson"], "https://64.media.tumblr.com/e357c6b982f84d96dd264b1087866403/91738fe90743dd91-8f/s250x400/21200cfb9d5388328d087d7620d2c007bd870f74.jpg"],
@@ -3964,6 +3966,8 @@ var database = [
 
 ["film", ["Wifelike"], "2022", ["2026 11 08"], 5, ["ger"], ["crime", "mystery", "sci-fi"], [], ["Netflix"], ["James Bird"], ["Jonathan Rhys Meyers", "Agam Darshi", "Fletcher Donovan"], "https://64.media.tumblr.com/d58d21596670489b1e78176269261426/f8e2beb16ef49162-ea/s250x400/c66dae873b6557273b497d045d693e647848c897.jpg"],
 
+["audiobook", ["Die drei ??? 135: Fluch des Piraten"], "2007", ["2026 11 10"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
 ["film", ["A.I. Artificial Intelligence", "A.I.: Künstliche Intelligenz"], "2001", ["2026 11 14"], 5, ["ger"], ["adventure", "drama", "sci-fi"], [], ["Netflix"], ["Steven Spielberg"], ["Haley Joel Osment", "Sam Robards", "Jude Law", "William Hurt", "Ken Leung"], "https://64.media.tumblr.com/a5f87cb6310b23a2fbebebfaed4c497c/e69f35e3184e93a0-a3/s250x400/cce97f87af9f667006a800e54e46f7fdb240ab13.jpg"],
 
 ["film", ["Far and Away", "In einem fernen Land"], "1992", ["2026 11 14"], 6, ["ger"], ["adventure", "drama", "romance"], [], ["Netflix"], ["Ron Howard"], ["Tom Cruise", "Nicole Kidman", "Brendan Gleeson"], "https://64.media.tumblr.com/6b5bae873a5d9f705ae8bc97a726253d/5626a6519e898b0e-a7/s250x400/d361e79192523a4ed94ae70ecbf29d2fb9a150d2.jpg"],
@@ -3972,7 +3976,11 @@ var database = [
 
 ["film", ["The Glass Castle", "Schloss aus Glas"], "2017", ["2026 11 15"], 7, ["ger"], ["biography", "drama"], [], ["Netflix"], ["Destin Daniel Cretton"], ["Brie Larson", "Woody Harrelson", "Max Greenfield", "Josh Caras", "Charlie Shotwell", "Sarah Snook", "Sadie Sink", "Jack Haven", "Shree Crooks", "Robin Bartlett"], "https://64.media.tumblr.com/6addf5707590f8883fd6f5779a0659c2/9f8f5d40f9550f3c-76/s250x400/d46bc9e7e27c41a908eab277342e73d648036f54.jpg"],
 
-["film", ["Demon Slayer - The Movie: Infinity Castle", "Demon Slayer - The Movie: Infinity Castle", "Kimetsu no Yaiba Movie 1: Mugenjou-hen - Akaza Sairai"], "2025", ["2026 11 18"], 4, ["ger"], ["anime", "action", "adventure"], ["bini", "nico"], [], ["Hikaru Kondô", "Haruo Sotozaki"], [], "https://64.media.tumblr.com/1ad44179296cfa02245f0f193c157084/147c2ce2d1a3452d-0f/s250x400/cbb991a05dff370a57ea52e8fb00dc36f486c6be.jpg"]
+["film", ["Collateral"], "2004", ["2026 11 15"], 6, ["ger"], ["action", "crime", "drama"], [], ["Netflix"], ["Michael Mann"], ["Tom Cruise", "Jamie Foxx", "Jada Pinkett Smith", "Mark Ruffalo", "Peter Berg", "Bruce McGill", "Barry Shabaka Henley"], "https://64.media.tumblr.com/f4fa73b553ad5ed78dfd62a2e68e6578/9755d6683e3f1436-6c/s250x400/bbee478366bb8ff79d2213ddd6b9b1b651ba3461.jpg"],
+
+["film", ["Demon Slayer - The Movie: Infinity Castle", "Demon Slayer - The Movie: Infinity Castle", "Kimetsu no Yaiba Movie 1: Mugenjou-hen - Akaza Sairai"], "2025", ["2026 11 18"], 4, ["ger"], ["anime", "action", "adventure"], ["bini", "nico"], [], ["Hikaru Kondô", "Haruo Sotozaki"], [], "https://64.media.tumblr.com/1ad44179296cfa02245f0f193c157084/147c2ce2d1a3452d-0f/s250x400/cbb991a05dff370a57ea52e8fb00dc36f486c6be.jpg"],
+
+["film", ["The Hunger Games: Sunrise on the Reaping", "Die Tribute von Panem: Sunrise on the Reaping"], "2026", ["2026 11 28"], 7, ["ger"], ["action", "adventure"], ["bini"], ["Kino", "Hunger Games"], ["Francis Lawrence"], ["Mckenna Grace", "Glenn Close", "Jesse Plemons", "Kieran Culkin", "Ralph Fiennes", "Maya Hawke", "Kelvin Harrison Jr.", "Elle Fanning", "Woody Harrelson", "Jennifer Lawrence", "Josh Hutcherson"], "https://64.media.tumblr.com/dabd2dc4d3c7e8b5d2fe4747bbd66e62/1ee6128901c26f60-dc/s250x400/64349509b5d6505df4e2226b6d41014f8c0da990.jpg"]
 
 	/*
 ,
