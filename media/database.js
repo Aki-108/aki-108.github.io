@@ -3990,7 +3990,17 @@ var database = [
 
 ["audiobook", ["Die drei ??? 141: und die Fußball-Falle"], "2008", [["2026 11 26", "2026 11 27"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
 
-["film", ["The Hunger Games: Sunrise on the Reaping", "Die Tribute von Panem: Sunrise on the Reaping"], "2026", ["2026 11 28"], 7, ["ger"], ["action", "adventure"], ["bini"], ["Kino", "Hunger Games"], ["Francis Lawrence"], ["Mckenna Grace", "Glenn Close", "Jesse Plemons", "Kieran Culkin", "Ralph Fiennes", "Maya Hawke", "Kelvin Harrison Jr.", "Elle Fanning", "Woody Harrelson", "Jennifer Lawrence", "Josh Hutcherson"], "https://64.media.tumblr.com/dabd2dc4d3c7e8b5d2fe4747bbd66e62/1ee6128901c26f60-dc/s250x400/64349509b5d6505df4e2226b6d41014f8c0da990.jpg"]
+["film", ["The Hunger Games: Sunrise on the Reaping", "Die Tribute von Panem: Sunrise on the Reaping"], "2026", ["2026 11 28"], 7, ["ger"], ["action", "adventure"], ["bini"], ["Kino", "Hunger Games"], ["Francis Lawrence"], ["Mckenna Grace", "Glenn Close", "Jesse Plemons", "Kieran Culkin", "Ralph Fiennes", "Maya Hawke", "Kelvin Harrison Jr.", "Elle Fanning", "Woody Harrelson", "Jennifer Lawrence", "Josh Hutcherson"], "https://64.media.tumblr.com/dabd2dc4d3c7e8b5d2fe4747bbd66e62/1ee6128901c26f60-dc/s250x400/64349509b5d6505df4e2226b6d41014f8c0da990.jpg"],
+
+["audiobook", ["Die drei ??? 142: Tödliches Eis"], "2008", [["2026 11 28", "2026 11 30"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["audiobook", ["Die drei ??? 143: und die Poker-Hölle"], "2008", [["2026 11 30", "2026 12 01"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["audiobook", ["Die drei ??? 144: Zwillinge der Finsternis"], "2008", [["2026 12 01", "2026 12 02"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["audiobook", ["Die drei ??? 145: und die Rache der Samurai"], "2009", ["", ["2026 12 02", "2026 12 03"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["audiobook", ["Die drei ??? 146: Der Biss der Bestie"], "2009", ["", ["2026 12 03", "2026 12 04"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"]
 
 	/*
 ,
