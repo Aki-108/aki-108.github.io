@@ -4000,7 +4000,15 @@ var database = [
 
 ["audiobook", ["Die drei ??? 145: und die Rache der Samurai"], "2009", ["", ["2026 12 02", "2026 12 03"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
 
-["audiobook", ["Die drei ??? 146: Der Biss der Bestie"], "2009", ["", ["2026 12 03", "2026 12 04"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"]
+["audiobook", ["Die drei ??? 146: Der Biss der Bestie"], "2009", ["", ["2026 12 03", "2026 12 04"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["audiobook", ["Die drei ??? 147: Grusel auf Campell Castle"], "2009", [["2026 12 05", "2026 12 06"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["audiobook", ["Die drei ??? 148: und die feurige Flut"], "2009", [["2026 12 06", "2026 12 07"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["audiobook", ["Die drei ??? 149: Der namenlose Gegner"], "2009", ["", "2026 12 08"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["audiobook", ["Die drei ??? 150: Geisterbucht"], "2010", [["2026 12 09", "2026 12 11"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"]
 
 	/*
 ,
