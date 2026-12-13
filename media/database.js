@@ -3898,11 +3898,11 @@ var database = [
 
 ["audiobook", ["Die drei ??? 122: und der Geisterzug"], "2005", ["", "2026 09 23"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/1f7b8bdfcdf0ee6972a85df3849d7736/dbde4c9286cb9614-14/s250x400/763245fbde767b0a7dc4a19e273528d07bff8adb.jpg"],
 
-["audiobook", ["Die drei ??? 123: Fußballfieber"], "2005", ["2026 09 24"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 123: Fußballfieber"], "2005", ["2026 09 24"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/70b9d45e4ab2fa46cd1da7f1cd767dde/a7ea4082ca0b4831-8c/s250x400/bf9de5a9fb4a2ab8c9791b4fe666ecfe966e79a5.jpg"],
 
-["audiobook", ["Die drei ??? 124: Geister-Canyon"], "2005", ["2026 09 24"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 124: Geister-Canyon"], "2005", ["2026 09 24"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/1c429d1566ac52a40dc1d0fdda50feb1/885794fd9281f070-c4/s250x400/1c877a72773e87ac8e9989320c43d79037bdbfff.jpg"],
 
-["audiobook", ["Die drei ??? 125: Feuermond"], "2005", [["2026 09 25", "2026 10 01"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 125: Feuermond"], "2005", [["2026 09 25", "2026 10 01"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/ae8e1f854a87d047e4e4c72be0ab2789/76c633dc6232469a-36/s250x400/21934b016ee824deda6f3679b4f9e66b5a00e8a9.jpg"],
 
 ["film", ["What's Your Number?", "Der perfekte Ex"], "2011", ["2026 10 02"], 6, ["ger"], ["comedy", "romance"], [], ["Netflix"], ["Mark Mylod"], ["Anna Faris", "Chris Evans", "Blythe Danner", "Chris Pratt", "Martin Freeman", "Andy Samberg", "Thomas Lennon", "Anthony Mackie"], "https://64.media.tumblr.com/6fa87305bda8b574e5a61e11e92ac958/08306d1480af1765-0e/s250x400/8dfc21c4a67c68a8208f4750c73cfb8ff8894bd7.jpg"],
 
@@ -3926,11 +3926,11 @@ var database = [
 
 ["short", ["The Wonderful Story of Henry Sugar", "Ich sehe was, was du nicht siehst"], "2023", ["2026 10 11"], 6, ["ger"], ["adventure", "comedy"], [], ["Netflix"], ["Wes Anderson"], ["Ralph Fiennes", "Benedict Cumberbatch", "Dev Patel", "Ben Kingsley", "Richard Ayoade"], "https://64.media.tumblr.com/193312f19c8c30e5171b36ab8b04d429/e4a27659010252f4-c3/s250x400/e3662caf02fe628bcf68aae8c66c69eb6c9aba7f.jpg"],
 
-["audiobook", ["Die drei ??? 126: Schrecken aus dem Moor"], "2005", [["2026 10 12", "2026 10 13"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 126: Schrecken aus dem Moor"], "2005", [["2026 10 12", "2026 10 13"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/aaa71575d94f2033c67d1b55a553097d/61d15a7b7680c193-df/s250x400/3906f93727e8381234aeac5440aff461a854bdc4.jpg"],
 
-["audiobook", ["Die drei ??? 127: Schwarze Madonna"], "2006", [["2026 10 14", "2026 10 15"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 127: Schwarze Madonna"], "2006", [["2026 10 14", "2026 10 15"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/6c886ce566d604bdaf1f3f92fea7b73c/bc2affd232dfc3b7-ca/s250x400/02ee96719e9b6c5db3e2846086e89fba7ac06732.jpg"],
 
-["audiobook", ["Die drei ??? 128: Schatten über Hollywood"], "2006", ["2026 10 19"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 128: Schatten über Hollywood"], "2006", ["2026 10 19"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/7166736c6e798e21b285581b27e9b6f6/6b523311fbac9a7b-d8/s250x400/006357a60c83e52eb9f4f7eda0e6282370da6495.jpg"],
 
 ["audiobook", ["Die drei ??? 129: SMS aus dem Grab"], "2006", ["2026 10 19"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
 
