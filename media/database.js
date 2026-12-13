@@ -3862,41 +3862,41 @@ var database = [
 
 ["audiobook", ["Die drei ??? 111: Die Höhle des Grauens"], "2003", ["2026 08 28"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/facc08c812657476595223df9e590c03/3ac9674c806e2890-30/s250x400/cc2f6547d33fb053b2ece4ff427ca7cb65ce95d8.jpg"],
 
-["series", ["The Worst Witch", "Eine lausige Hexe"], ["2017", "2020"], [["2026 08 29", "2026 09 03"]], 7, ["ger"], ["family", "fantasy"], [], ["Netflix", "ongoing"], ["Emma Reeves"], ["Clare Higgins", "Tamara Smart", "Bella Ramsey", "Nicola Stephenson"], "image"],
+["series", ["The Worst Witch", "Eine lausige Hexe"], ["2017", "2020"], [["2026 08 29", "2026 09 03"]], 7, ["ger"], ["family", "fantasy"], [], ["Netflix", "ongoing"], ["Emma Reeves"], ["Clare Higgins", "Tamara Smart", "Bella Ramsey", "Nicola Stephenson"], "https://64.media.tumblr.com/7ea3cc1dde6804b0fa5dff84c8df7901/2a0bcd831e942d19-8e/s250x400/82e60ddcef068783076b4bde953a9a8d28374267.jpg"],
 
 ["film", ["Companion", "Companion - Die perfekte Begleitung"], "2025", ["2026 08 30"], 8, ["ger"], ["sci-fi", "thriller"], [], ["Netflix"], ["Drew Hancock"], ["Lukas Gage", "Megan Suri", "Rupert Friend"], "https://64.media.tumblr.com/e313b3152bb6e6badec773a546a23697/973ff82f4095d402-bf/s250x400/3dc19ba416510cb3d764bd74838238badcfeb258.jpg"],
 
-["audiobook", ["Die drei ??? 112: Schlucht der Dämonen"], "2003", [["2026 08 31", "2026 09 01"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 112: Schlucht der Dämonen"], "2003", [["2026 08 31", "2026 09 01"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/78b3623ca7f14159a365d55643bd9f20/131beefb49afb008-e6/s250x400/6d298fef536d7867e290a70664a401cc1ad0b7f6.jpg"],
 
-["audiobook", ["Die drei ??? 113: Das Auge des Drachen"], "2003", ["2026 09 02"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 113: Das Auge des Drachen"], "2003", ["2026 09 02"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/c4f1c1a50ba5b7dc0909e6d27e1a584f/69624879926190a2-0f/s250x400/d24ac2711de1e5065bc296dae5d577d41886d944.jpg"],
 
-["audiobook", ["Die drei ??? 114: Die Villa der Toten"], "2003", [["2026 09 02", "2026 09 03"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 114: Die Villa der Toten"], "2003", [["2026 09 02", "2026 09 03"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/f6755e12615506c42e4b51a61695c0ed/bea7b50105f94550-95/s250x400/49dea6b1a598fe1eb8c66849b5a39451c9a13654.jpg"],
 
-["audiobook", ["Die drei ??? 115: Auf tödlichem Kurs"], "2004", ["", ["2026 09 04", "2026 09 07"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 115: Auf tödlichem Kurs"], "2004", ["", ["2026 09 04", "2026 09 07"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/8a6d1c40465c6f5b15d62ee732804933/e0f19bf31c253278-f8/s250x400/bab99a2fcb93d4b1eaeba1a776e4f974319ac87b.jpg"],
 
 ["film", ["Apex"], "2026", ["2026 09 05"], 5, ["ger"], ["action", "thriller"], [], ["Netflix"], ["Baltasar Kormákur"], ["Charlize Theron", "Taron Egerton", "Eric Bana"], "https://64.media.tumblr.com/2361beaeaebd6e52eb3992cd2680a22a/f486c7a8de282407-ca/s250x400/b6bc658dcc07f220dc3bd5d22d94384c5710bd12.jpg"],
 
 ["film", ["Scouts Guide to the Zombie Apocalypse", "Scouts vs. Zombies - Handbuch zur Zombie-Apokalypse"], "2015", ["2026 09 06"], 6, ["ger"], ["action", "comedy", "horror"], [], ["Netflix"], ["Christopher Landon"], ["Tye Sheridan", "Logan Miller", "Lukas Gage"], "https://64.media.tumblr.com/89590d92b540f97667d434eed88cad06/0df7c1c161c0c2fe-bf/s250x400/25660ca12aab6fc15368a0c863adb3ac95716356.jpg"],
 
-["audiobook", ["Die drei ??? 116: Codename: Cobra"], "2004", [["2026 09 09", "2026 09 10"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 116: Codename: Cobra"], "2004", [["2026 09 09", "2026 09 10"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/aad7f2b7f8023636398dc86575c99f07/9653e3c3f8a1f73b-c9/s250x400/6d9daf5e3a323ecaf2a4984b573d555308ee5152.jpg"],
 
-["audiobook", ["Die drei ??? 117: Der finstere Rivale"], "2004", [["2026 09 10", "2026 09 12"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 117: Der finstere Rivale"], "2004", [["2026 09 10", "2026 09 12"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/a0cf8a9e49c5397b2f3878fbbed0e386/d9ee108825de4bb4-a9/s250x400/4be4d699d8ee6837d6d15da04fd79a4ca222434a.jpg"],
 
 ["film", ["Scary Movie 2"], "2001", ["2026 09 12"], 4, ["ger"], ["comedy"], [], ["Netflix"], ["Keenen Ivory Wayans"], ["Natasha Lyonne", "James Woods", "Anna Faris", "Marlon Wayans", "Shawn Wayans", "Regina Hall", "David Cross", "Chris Elliott", "Tori Spelling"], "https://64.media.tumblr.com/cb1f78abdf1012cb5956ebbda8c91331/1810b6a294b423ca-d5/s250x400/06919dc44e6bdb2a13be3d3768e734ed7beb369f.jpg"],
 
-["audiobook", ["Die drei ??? 118: Das düstere Vermächtnis"], "2004", [["2026 09 12", "2026 09 14"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 118: Das düstere Vermächtnis"], "2004", [["2026 09 12", "2026 09 14"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/fb55c74ff7a63130c4172f3da0ad0248/084369addafb3ea1-34/s250x400/3e81df885adf47994d10318d3dfc2461e1860879.jpg"],
 
 ["film", ["Avatar Aang: The Last Airbender", "Die Legende von Aang: Der Herr der Elemente"], "2026", ["2026 09 16"], 6, ["eng"], ["animation", "action", "adventure"], ["bini", "nico"], [], ["Steve Ahn", "William Mata", "Lauren Montgomery"], [], "https://64.media.tumblr.com/cdd1dba78b08f93d945afaa16945eaeb/190c979ae0d3a17b-b1/s250x400/531898763e82247360f986fe51a5d65778d363ae.jpg"],
 
-["audiobook", ["Die drei ??? 119: Der geheime Schlüssel"], "2004", [["2026 09 17", "2026 09 18"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 119: Der geheime Schlüssel"], "2004", [["2026 09 17", "2026 09 18"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/c16e14397b9efe4e848b4049a6bae659/b9d804fe004ebc61-de/s250x400/7edaaf2305d0e8677065e1a6187ea9d980a406a8.jpg"],
 
 ["film", ["Regretting You", "All das Ungesagte zwischen uns"], "2025", ["2026 09 20"], 7, ["ger"], ["drama", "romance"], [], ["Netflix"], ["Josh Boone"], ["Allison Williams", "Mckenna Grace", "Dave Franco", "Scott Eastwood", "Clancy Brown", "Marcelle LeBlanc"], "https://64.media.tumblr.com/d1932fc22341a3f27113cd54e21f1a10/97f1ef55f8fe5a10-34/s250x400/3906b3c2196d9f177e04fe45db657b9153ae8d00.jpg"],
 
-["audiobook", ["Die drei ??? 120: Der schwarze Skorpion"], "2004", [["2026 09 20", "2026 09 22"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 120: Der schwarze Skorpion"], "2004", [["2026 09 20", "2026 09 22"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/4bac99709591e280eaae1322ab613775/cc5d159048079565-71/s250x400/341720b10ae33478c3cbff678c03fb22c9f9fa88.jpg"],
 
-["audiobook", ["Die drei ??? 121: Spur ins Nichts"], "2005", ["", "2026 09 23"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 121: Spur ins Nichts"], "2005", ["", "2026 09 23"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/0d70d638131398209c330d69bcfa34b1/87f78028957677a6-f1/s250x400/4ef5a656e494df6ac1023a2bfcb1d0bfff137e68.jpg"],
 
-["audiobook", ["Die drei ??? 122: und der Geisterzug"], "2005", ["", "2026 09 23"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 122: und der Geisterzug"], "2005", ["", "2026 09 23"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/1f7b8bdfcdf0ee6972a85df3849d7736/dbde4c9286cb9614-14/s250x400/763245fbde767b0a7dc4a19e273528d07bff8adb.jpg"],
 
 ["audiobook", ["Die drei ??? 123: Fußballfieber"], "2005", ["2026 09 24"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
 
