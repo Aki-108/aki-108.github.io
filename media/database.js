@@ -1224,7 +1224,7 @@ var database = [
 	        
 ["film", ["Evangelion: 1.0 - You Are (Not) Alone", "Evangelion: 1.0 - You Are (Not) Alone", "Evangelion Shin Gekijôban: Jo"], "2007", ["2015 12 29", "2021 08 10", ["2026 12 14", "1.01"]], 5, ["ger"], ["anime", "action"], ["bini", "nico"], ["Evangelion"], ["Masayuki", "Kazuya Tsurumaki", "Hideaki Anno"], [], "https://49.media.tumblr.com/6ff2b3129c09c8777eae5d8609018c3c/tumblr_o04mrbA4bo1v2s5upo1_250.jpg"],
 	        
-["film", ["Evangelion: 2.0: You Can (Not) Advance", "Evangelion: 2.0: You Can (Not) Advance", "Evangerion shin gekijôban: Ha"], "2009", ["2015 12 29", "2021 08 30"], 7, ["ger"], ["anime", "action"], ["bini", "nico"], ["Evangelion"], ["Masayuki", "Kazuya Tsurumaki", "Hideaki Anno"], [], "https://40.media.tumblr.com/bbf8cf700689a6ee0360f9814b981929/tumblr_o04seyfmI71v2s5upo1_250.jpg"],
+["film", ["Evangelion: 2.0: You Can (Not) Advance", "Evangelion: 2.0: You Can (Not) Advance", "Evangerion shin gekijôban: Ha"], "2009", ["2015 12 29", "2021 08 30", "2026 12 16"], 7, ["ger"], ["anime", "action"], ["bini", "nico"], ["Evangelion"], ["Masayuki", "Kazuya Tsurumaki", "Hideaki Anno"], [], "https://40.media.tumblr.com/bbf8cf700689a6ee0360f9814b981929/tumblr_o04seyfmI71v2s5upo1_250.jpg"],
 	        
 ["film", ["The Nightmare Before Christmas", "Nightmare Before Christmas"], "1993", ["2016 01 02", "2017 10 31"], 6, ["ger"], ["animation", "family"], ["bini", "nico", "jessie", "sai"], ["Netflix"], ["Henry Selick"], [], "https://49.media.tumblr.com/aabd229a21c1f022d7531cc62126752d/tumblr_o0cab7OkQj1v2s5upo1_250.jpg"],
 	        
