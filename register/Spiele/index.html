@@ -1084,10 +1084,10 @@
 	}
 	
 	function updateSelection() {
-		let players = document.getElementById("rangePlayers").value;
+		let players = parseInt(document.getElementById("rangePlayers").value);
 		document.getElementById("settingPlayers").getElementsByTagName("span")[0].innerHTML = players < 10 ? players : "/";
 		Object.values(document.getElementsByClassName("entry")).forEach(function(entry) {
-			if ((entry.getAttribute("minplayers") <= players && entry.getAttribute("maxplayers") >= players) || players == 10) {
+			if ((parseInt(entry.getAttribute("minplayers")) <= players && parseInt(entry.getAttribute("maxplayers")) >= players) || players == 10) {
 				for (let button of document.getElementById("settingType").children) {
 					if (entry.classList.contains(button.id)) {
 						if (button.classList.contains("active")) {
