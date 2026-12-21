@@ -4008,7 +4008,9 @@ var database = [
 
 ["audiobook", ["Die drei ??? 149: Der namenlose Gegner"], "2009", ["", "2026 12 08"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
 
-["audiobook", ["Die drei ??? 150: Geisterbucht"], "2010", [["2026 12 09", "2026 12 11"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"]
+["audiobook", ["Die drei ??? 150: Geisterbucht"], "2010", [["2026 12 09", "2026 12 11"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["audiobook", ["Die drei ??? 151: Schwarze Sonne"], "2011", [["2026 12 16", "2026 12 20"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"]
 
 	/*
 ,
