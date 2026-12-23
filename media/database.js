@@ -3932,17 +3932,17 @@ var database = [
 
 ["audiobook", ["Die drei ??? 128: Schatten über Hollywood"], "2006", ["2026 10 19"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/7166736c6e798e21b285581b27e9b6f6/6b523311fbac9a7b-d8/s250x400/006357a60c83e52eb9f4f7eda0e6282370da6495.jpg"],
 
-["audiobook", ["Die drei ??? 129: SMS aus dem Grab"], "2006", ["2026 10 19"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 129: SMS aus dem Grab"], "2006", ["2026 10 19"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/24ada7a9967b2d6a4e155f92dd2f8634/3eb3320441102fbf-7b/s250x400/be33d639ff37f98e5e7d2a7a1c6320bfb4ef9201.jpg"],
 
-["audiobook", ["Die drei ??? 130: Fluch des Drachen"], "2006", [["2026 10 22", "2026 10 24"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 130: Fluch des Drachen"], "2006", [["2026 10 22", "2026 10 24"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/1a79750b508cdf06848f4576a043e7a0/5d53e290ee8c9b82-ef/s250x400/a8ba5f8233a050fed0dae956dd78569e6d7f4b13.jpg"],
 
-["audiobook", ["Die drei ??? 131: Haus des Schreckens"], "2006", ["", ["2026 10 25", "2026 10 27"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 131: Haus des Schreckens"], "2006", ["", ["2026 10 25", "2026 10 27"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/0bcda091e88215bca94d86589d5eb524/94eb9e36f6ab552f-e9/s250x400/77edced1635a0122169631e4f6e623ef4a21a6a4.jpg"],
 
-["audiobook", ["Die drei ??? 132: Spuk im Netz"], "2006", [["2026 10 27", "2026 10 30"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 132: Spuk im Netz"], "2006", [["2026 10 27", "2026 10 30"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/b8afd3badefac21659c4a41201d18fc5/d455072d719565f6-b1/s250x400/38ff5b7d9973a17fc28c65b7dc5ffa6b3a3271ca.jpg"],
 
 ["short", ["The Rat Catcher", "Der Rattenfänger"], "2023", ["2026 11 01"], 5, ["ger"], ["comedy"], ["syl"], ["Netflix"], ["Wes Anderson"], ["Richard Ayoade", "Ralph Fiennes", "Rupert Friend"], "https://64.media.tumblr.com/bd4c7b6ba4acf5f4ff925575e9ba067d/2e8259147daae3df-5e/s250x400/5e77e4ec99a63c8f0b9eeeb6c39f0ecc32f6ca3b.jpg"],
 
-["audiobook", ["Die drei ??? 133: Fels der Dämonen"], "2007", [["2026 11 01", "2026 11 04"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 133: Fels der Dämonen"], "2007", [["2026 11 01", "2026 11 04"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/633b95728b2cb63705a0ba3ec8d5a53b/d1e769f192a47f9a-9c/s250x400/f42a3551dcbfd5f635f7f398e9e9241d00906a95.jpg"],
 
 ["short", ["Poison", "Gift"], "2023", ["2026 11 02"], 4, ["ger"], ["comedy", "drama"], [], ["Netflix"], ["Wes Anderson"], ["Dev Patel", "Benedict Cumberbatch", "Ralph Fiennes", "Ben Kingsley"], "https://64.media.tumblr.com/b18204d74764d5136138b4209223eb3b/251b5868b7607791-74/s250x400/52ada0782da04a38469fc322f27ddf2883e6aa4a.jpg"],
 
@@ -3952,9 +3952,9 @@ var database = [
 
 ["film", ["Halloween"], "2018", [["2026 11 02", "2026 11 03"]], 4, ["ger"], ["horror", "drama", "crime"], [], ["Netflix"], ["David Gordon Green"], ["Jamie Lee Curtis", "Judy Greer", "Dylan Arnold", "Miles Robbins"], "https://64.media.tumblr.com/c0f010b9aedb78d99538052632d2a28f/c9ad0ef518991b28-99/s250x400/0e13a8f10dd913894b6f4b8d5ca0dbf02d4a00ca.jpg"],
 
-["audiobook", ["Die drei ??? 134: Der tote Mönch"], "2007", ["2026 11 04"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 134: Der tote Mönch"], "2007", ["2026 11 04"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/af1048f3a18bef8c37a2ca1f88a8cd07/f9cd56063536d13a-35/s250x400/3d0fbc45b7fc5662684e47d6aa96b6aa4f6f7ebd.jpg"],
 
-["audiobook", ["Die drei ??? 136: und das versunkene Dorf"], "2007", [["2026 11 04", "2026 11 10"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 136: und das versunkene Dorf"], "2007", [["2026 11 04", "2026 11 10"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["André Marx"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/5f81315e73235783df7ba2695633eeee/c58f45970f7503f8-48/s250x400/4c15a248460d104c8cc5c17abf3cb2773852101d.jpg"],
 
 ["film", ["Scream", "Scream - Schrei!"], "1996", ["2026 11 05"], 8, ["ger"], ["horror", "mystery"], [], ["Netflix"], ["Wes Craven"], ["Drew Barrymore", "Neve Campbell", "Skeet Ulrich", "Courteney Cox", "Matthew Lillard", "Liev Schreiber"], "https://64.media.tumblr.com/07e8fdef46c4e9fa13fc5010f43bab3d/d8f9c4dd6295d72f-3b/s250x400/937da21ae9768abe18825193504c2180fceabc8b.jpg"],
 
