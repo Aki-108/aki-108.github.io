@@ -4010,7 +4010,11 @@ var database = [
 
 ["audiobook", ["Die drei ??? 150: Geisterbucht"], "2010", [["2026 12 09", "2026 12 11"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
 
-["audiobook", ["Die drei ??? 151: Schwarze Sonne"], "2011", [["2026 12 16", "2026 12 20"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"]
+["audiobook", ["Die drei ??? 151: Schwarze Sonne"], "2011", [["2026 12 16", "2026 12 20"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["audiobook", ["Die drei ??? 152: Skatboardfieber"], "2011", [["2026 12 24", "2026 12 27"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["audiobook", ["Die drei ??? 153: und das Fußballphantom"], "2011", [["2026 12 27", ""]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???", "watching"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"]
 
 	/*
 ,
