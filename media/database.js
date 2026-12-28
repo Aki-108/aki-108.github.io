@@ -329,7 +329,7 @@ var database = [
 	        
 ["film", ["Project Power"], "2020", ["2020 08 21"], 7, ["ger"], ["action", "crime"], [], ["Netflix"], ["Henry Joost", "Ariel Schulman"], ["Jamie Foxx", "Joseph Gordon-Levitt", "Rodrigo Santoro", "Casey Neistat", "Dominique Fishback"], "https://64.media.tumblr.com/839621d06e31e60f3dacd6df4aaa4ea0/5a4a32d998cfdaa5-95/s250x400/981dbde98d53aed73a0bd155e73e347a388478f6.jpg"],
 	        
-["film", ["Nerve"], "2016", ["2017 01 23"], 6, ["ger"], ["adventure", "crime"], [], [], ["Henry Joost", "Ariel Schulman"], ["Emma Roberts", "Dave Franco", "Samira Wiley", "Casey Neistat", "Miles Heizer"], "https://68.media.tumblr.com/df54a4ed23cbe1738a7c346bfa8e4782/tumblr_okc8orMOiT1v2s5upo1_250.jpg"],
+["film", ["Nerve"], "2016", ["2017 01 23"], 6, ["ger"], ["adventure", "crime"], [], [], ["Henry Joost", "Ariel Schulman"], ["Emma Roberts", "Dave Franco", "Samira Wiley", "Casey Neistat", "Miles Heizer", "Juliette Lewis"], "https://68.media.tumblr.com/df54a4ed23cbe1738a7c346bfa8e4782/tumblr_okc8orMOiT1v2s5upo1_250.jpg"],
 	        
 ["film", ["Jurassic World"], "2015", ["2017 01 24", "2019 04 27", "2025 01 19"], 7, ["ger"], ["action", "adventure", "sci-fi"], ["bini", "syl", "je"], ["Jurassic Park", "Netflix"], ["Colin Trevorrow"], ["Chris Pratt", "Vincent D'Onofrio", "Jake Johnson", "Omar Sy", "Judy Greer", "BD Wong", "Nick Robinson", "Irrfan Khan", "Katie McGrath", "Bryce Dallas Howard", "Lauren Lapkus"], "https://68.media.tumblr.com/192dd7ebda074ade64f0bc5b5aceb29e/tumblr_okjlsiKiZK1v2s5upo1_250.jpg"],
 	        
@@ -349,7 +349,7 @@ var database = [
 	        
 ["film", ["Snowden"], "2016", ["2016 11 29", "2019 09 07"], 7, ["ger"], ["biography", "crime"], ["syl"], ["Kino"], ["Oliver Stone"], ["Joseph Gordon-Levitt", "Nicolas Cage", "Timothy Olyphant", "Tom Wilkinson", "Scott Eastwood", "LaKeith Stanfield"], "https://66.media.tumblr.com/b37aa4091b390785cdb5639a3361f65e/tumblr_ohf6nbgGlW1v2s5upo1_250.jpg"],
 	        
-["film", ["The Walk"], "2015", ["2017 10 26"], 7, ["ger"], ["adventure", "biography"], [], ["Netflix"], ["Robert Zemeckis"], ["Joseph Gordon-Levitt", "Ben Kingsley", "Charlotte Le Bon"], "https://66.media.tumblr.com/764d97b4a28744ce992be1ba95d22d9a/tumblr_py7vpvHz8R1v2s5upo1_250.jpg"],
+["film", ["The Walk"], "2015", ["2017 10 26"], 7, ["ger"], ["adventure", "biography"], [], ["Netflix"], ["Robert Zemeckis"], ["Joseph Gordon-Levitt", "Ben Kingsley", "Charlotte Le Bon", "Mark Camacho"], "https://66.media.tumblr.com/764d97b4a28744ce992be1ba95d22d9a/tumblr_py7vpvHz8R1v2s5upo1_250.jpg"],
 	        
 ["film", ["The Perks of Being a Wallflower", "Vielleicht lieber morgen"], "2012", ["2017 11 22"], 9, ["ger"], ["drama", "romance"], [], ["Netflix"], ["Stephen Chbosky"], ["Johnny Simmons", "Emma Watson", "Joan Cusack", "Kate Walsh", "Logan Lerman", "Mae Whitman", "Paul Rudd", "Nina Dobrev", "Logan Lerman", "Melanie Lynskey"], "https://66.media.tumblr.com/993796638f9b7c93316a8a993ca05ccf/tumblr_pyefmgAgvd1v2s5upo1_250.jpg"],
 	        
@@ -774,7 +774,7 @@ var database = [
 	        
 ["film", ["Shrek 2", "Shrek 2 - Der tollkühne Held kehrt zurück"], "2004", ["2017 05 01", "2018 09 17", "2024 05 07"], 7, ["ger"], ["animation", "adventure", "comedy"], [], ["Netflix", "Shrek"], ["Andrew Adamson", "Kelly Asbury", "Conrad Vernon"], [], "https://68.media.tumblr.com/e23642a17742f11ff60c8655c6ea5600/tumblr_oqu1cffUwd1v2s5upo1_250.jpg"],
 	        
-["film", ["Arrival"], "2016", ["2017 04 23", "2025 03 15"], 8, ["ger"], ["drama", "mystery", "sci-fi"], ["bini", "syl"], ["Netflix"], ["Denis Villeneuve"], ["Amy Adams", "Jeremy Renner", "Mark O'Brien", "Forest Whitaker"], "https://68.media.tumblr.com/d2d8214d708299c7122cd40bdc6c788c/tumblr_oovk0rrHb11v2s5upo1_250.jpg"],
+["film", ["Arrival"], "2016", ["2017 04 23", "2025 03 15"], 8, ["ger"], ["drama", "mystery", "sci-fi"], ["bini", "syl"], ["Netflix"], ["Denis Villeneuve"], ["Amy Adams", "Jeremy Renner", "Mark O'Brien", "Forest Whitaker", "Mark Camacho"], "https://68.media.tumblr.com/d2d8214d708299c7122cd40bdc6c788c/tumblr_oovk0rrHb11v2s5upo1_250.jpg"],
 	        
 ["film", ["Tangled"], "2010", ["2017 04 17"], 7, ["ger"], ["animation", "adventure"], [], [], ["Nathan Greno", "Byron Howard"], [], "https://68.media.tumblr.com/b533482ed1218266106a3ca0ba880619/tumblr_oor74rJGZc1v2s5upo1_250.jpg"],
 	        
@@ -1050,7 +1050,7 @@ var database = [
 	        
 ["film", ["The Wolverine", "Wolverine: Weg des Kriegers"], "2013", ["2016 03 05", "2017 07 18", "2024 06 15"], 8, ["ger"], ["action", "adventure", "supernatural"], [], ["X-Men", "Marvel", "Diesney+"], ["James Mangold"], ["Hugh Jackman", "Ian McKellen", "Patrick Stewart", "Hiroyuki Sanada", "Famke Janssen"], "https://49.media.tumblr.com/264f3a962c02c1111dfc98b562fa3f54/tumblr_o3mabcUxiF1v2s5upo1_250.jpg"],
 	        
-["film", ["X-Men: Days of Future Past", "X-Men: Zukunft ist Vergangenheit"], "2014", ["2016 03 06", "2024 06 18"], 7, ["ger"], ["action", "adventure", "supernatural"], [], ["X-Men", "Marvel", "Disney+"], ["Bryan Singer"], ["Hugh Jackman", "James McAvoy", "Michael Fassbender", "Jennifer Lawrence", "Halle Berry", "Nicholas Hoult", "Elliot Page", "Peter Dinklage", "Omar Sy", "Ian McKellen", "Patrick Stewart", "James Marsden", "Anna Paquin", "Evan Peters", "Booboo Stewart", "Famke Janssen", "Bingbing Fan"], "https://40.media.tumblr.com/0078e739ad92ce6b6af8d0659fd0cee3/tumblr_o3u4pxeQuh1v2s5upo1_250.jpg"],
+["film", ["X-Men: Days of Future Past", "X-Men: Zukunft ist Vergangenheit"], "2014", ["2016 03 06", "2024 06 18"], 7, ["ger"], ["action", "adventure", "supernatural"], [], ["X-Men", "Marvel", "Disney+"], ["Bryan Singer"], ["Hugh Jackman", "James McAvoy", "Michael Fassbender", "Jennifer Lawrence", "Halle Berry", "Nicholas Hoult", "Elliot Page", "Peter Dinklage", "Omar Sy", "Ian McKellen", "Patrick Stewart", "James Marsden", "Anna Paquin", "Evan Peters", "Booboo Stewart", "Famke Janssen", "Bingbing Fan", "Mark Camacho"], "https://40.media.tumblr.com/0078e739ad92ce6b6af8d0659fd0cee3/tumblr_o3u4pxeQuh1v2s5upo1_250.jpg"],
 	        
 ["film", ["Deadpool"], "2016", ["2016 07 16", "2016 10 21", "2024 06 25"], 8, ["ger"], ["action", "adventure", "comedy", "sci-fi"], [], ["X-Men", "Marvel", "Diesney+"], ["Tim Miller"], ["Ryan Reynolds", "Stan Lee", "Morena Baccarin", "Karan Soni", "Brianna Hildebrand", "Ed Skrein", "T.J. Miller"], "https://68.media.tumblr.com/72f4e55f3867399b6805a20c07d199c7/tumblr_oagky8I8Ie1v2s5upo1_250.jpg"],
 	        
@@ -1070,7 +1070,7 @@ var database = [
 	        
 ["film", ["The Interview"], "2014", ["2016 01 28"], 2, ["ger"], ["action", "adventure", "comedy"], [], [], ["Evan Goldberg", "Seth Rogen"], ["Seth Rogen", "James Franco", "Lizzy Caplan", "Randall Park", "Joseph Gordon-Levitt", "Eminem", "Emma Stone", "Timothy Simons"], "https://49.media.tumblr.com/229979bb34bf3d9e30e912e6df5719e7/tumblr_o1ohkdxqmf1v2s5upo1_250.jpg"],
 	        
-["film", ["Hick", "Runaway Girl"], "2011", ["2015 09 02"], 5, ["ger"], ["comedy", "drama"], [], [], ["Derick Martini"], ["Chloë Grace Moretz", "Eddie Redmayne", "Alec Baldwin", "Blake Lively"], "https://37.media.tumblr.com/533f1e086c366988b8c1900ee0c5ef2e/tumblr_o0p3bzW7ZY1v2s5upo1_250.jpg"],
+["film", ["Hick", "Runaway Girl"], "2011", ["2015 09 02"], 5, ["ger"], ["comedy", "drama"], [], [], ["Derick Martini"], ["Chloë Grace Moretz", "Eddie Redmayne", "Alec Baldwin", "Blake Lively", "Juliette Lewis"], "https://37.media.tumblr.com/533f1e086c366988b8c1900ee0c5ef2e/tumblr_o0p3bzW7ZY1v2s5upo1_250.jpg"],
 	        
 ["film", ["Amélie", "Die fabelhafte Welt der Amelie", "Le fabuleux destin d'Amélie Poulain"], "2001", ["2015 09 14", "2017 09 16"], 10, ["ger"], ["comedy", "romance"], ["syl"], [], ["Jean-Pierre Jeunet"], ["Audrey Tautou"], "https://66.media.tumblr.com/b3a1d3e14c3667279bf48b3b0ffbf342/tumblr_of8q3n1X8H1v2s5upo1_250.jpg"],
 	        
@@ -1860,7 +1860,7 @@ var database = [
 
 ["film", ["Woodstock '69/'89"], "1989", ["2021 07 24"], 5, ["ger"], ["documentary"], [], [], ["Uli Pfau"], [], "https://64.media.tumblr.com/45aa578c971f103efd7ef38bfc7d3515/a72c572e4240ac6d-5e/s250x400/f9fdc3b86bf85dc2dba6167762ca395e7a5968e0.jpg"],
 
-["film", ["Doctor Sleep", "Doctor Sleeps Erwachen"], "2019", ["2021 07 26"], 8, ["ger"], ["drama", "fantasy", "horror"], ["nico"], ["Netflix"], ["Mike Flanagan"], ["Ewan McGregor", "Rebecca Ferguson", "Cliff Curtis", "Zahn McClarnon", "Emily Alyn Lind", "Selena Anduze", "Robert Longstreet", "Carel Struycken", "James Flanagan", "Bruce Greenwood", "Kk Heim"], "https://64.media.tumblr.com/9110e8efd4e3994129be19385174d3bc/7365831aa8d19cd6-ef/s250x400/ba562ba6b6b18ff5ee36d31c07c6c2872065eefc.jpg"],
+["film", ["Doctor Sleep", "Doctor Sleeps Erwachen"], "2019", ["2021 07 26"], 8, ["ger"], ["drama", "fantasy", "horror"], ["nico"], ["Netflix"], ["Mike Flanagan"], ["Ewan McGregor", "Rebecca Ferguson", "Cliff Curtis", "Zahn McClarnon", "Emily Alyn Lind", "Selena Anduze", "Robert Longstreet", "Carel Struycken", "James Flanagan", "Bruce Greenwood", "Kk Heim", "Jacob Tremblay"], "https://64.media.tumblr.com/9110e8efd4e3994129be19385174d3bc/7365831aa8d19cd6-ef/s250x400/ba562ba6b6b18ff5ee36d31c07c6c2872065eefc.jpg"],
 
 ["series", ["Mushishi: Zoku Shou"], "2014", [["2021 08 03", "2021 08 24", "S1"], ["2021 08 24", "Special"], ["2021 08 24", "2021 09 07", "S2"]], 6, ["jap"], ["anime", "drama", "fantasy", "adventure"], ["bini", "nico"], ["Mushishi"], ["Yuki Urushibara"], [], "https://64.media.tumblr.com/1290719a2a5d2445adc987efd66d03bc/23d2440afd177e2e-26/s250x400/417947440c39b7bcc004b484bc9d9312a8d83af1.jpg"],
 
@@ -3086,7 +3086,7 @@ var database = [
 
 ["film", ["First Daughter", "Ein Date mit Hindernissen"], "2004", ["2024 10 06"], 6, ["ger"], ["comedy", "drama"], [], ["Netflix"], ["Forest Whitaker"], ["Justine Wachsberger", "Michael Keaton", "Margaret Colin", "Katie Holmes"], "https://64.media.tumblr.com/9b63715861115852aec81b3434738603/ddccf5886aafe3fb-2c/s250x400/f4471169938f91eca71a6c5ffce73c85a00e37f0.jpg"],
 
-["film", ["The Mummy", "Die Mumie"], "2017", ["2024 10 06"], 6, ["ger"], ["action", "adventure"], [], ["Netflix"], ["Alex Kurtzman"], ["Tom Cruise", "Jake Johnson", "Annabelle Wallis", "Sofia Boutella", "Marwan Kenzari"], "https://64.media.tumblr.com/fc4c921657d02c114f2de0320683ddf2/ae12e8cbf49f0d73-f3/s250x400/786f5782d10be85b92c519ac9b104f1d17cd217b.jpg"],
+["film", ["The Mummy", "Die Mumie"], "2017", ["2024 10 06"], 6, ["ger"], ["action", "adventure"], [], ["Netflix"], ["Alex Kurtzman"], ["Tom Cruise", "Jake Johnson", "Annabelle Wallis", "Sofia Boutella", "Marwan Kenzari", "Russell Crowe"], "https://64.media.tumblr.com/fc4c921657d02c114f2de0320683ddf2/ae12e8cbf49f0d73-f3/s250x400/786f5782d10be85b92c519ac9b104f1d17cd217b.jpg"],
 
 ["series", ["High School Musical: The Musical - The Series", "High School Musical: Das Musical: Die Serie"], ["2019", "2023"], [["2024 10 07", "2024 10 16", "S1"]], 6, ["ger"], ["comedy", "drama"], [], ["Disney+", "ongoing"], ["Peter Barsocchini", "Tim Federle"], ["Sofia Wylie", "Matt Cornett", "Olivia Rodrigo"], "https://64.media.tumblr.com/082db2f6eb24b5e932aed97c1eadd513/401c2fa87e9034bd-37/s400x600/148c02ca935ac246ea759fac60e16bfaff07139a.jpg"],
 
@@ -3864,7 +3864,7 @@ var database = [
 
 ["series", ["The Worst Witch", "Eine lausige Hexe"], ["2017", "2020"], [["2026 08 29", "2026 09 03"]], 7, ["ger"], ["family", "fantasy"], [], ["Netflix", "ongoing"], ["Emma Reeves"], ["Clare Higgins", "Tamara Smart", "Bella Ramsey", "Nicola Stephenson"], "https://64.media.tumblr.com/7ea3cc1dde6804b0fa5dff84c8df7901/2a0bcd831e942d19-8e/s250x400/82e60ddcef068783076b4bde953a9a8d28374267.jpg"],
 
-["film", ["Companion", "Companion - Die perfekte Begleitung"], "2025", ["2026 08 30"], 8, ["ger"], ["sci-fi", "thriller"], [], ["Netflix"], ["Drew Hancock"], ["Lukas Gage", "Megan Suri", "Rupert Friend"], "https://64.media.tumblr.com/e313b3152bb6e6badec773a546a23697/973ff82f4095d402-bf/s250x400/3dc19ba416510cb3d764bd74838238badcfeb258.jpg"],
+["film", ["Companion", "Companion - Die perfekte Begleitung"], "2025", ["2026 08 30"], 8, ["ger"], ["sci-fi", "thriller"], [], ["Netflix"], ["Drew Hancock"], ["Lukas Gage", "Megan Suri", "Rupert Friend", "Marc Menchaca"], "https://64.media.tumblr.com/e313b3152bb6e6badec773a546a23697/973ff82f4095d402-bf/s250x400/3dc19ba416510cb3d764bd74838238badcfeb258.jpg"],
 
 ["audiobook", ["Die drei ??? 112: Schlucht der Dämonen"], "2003", [["2026 08 31", "2026 09 01"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/78b3623ca7f14159a365d55643bd9f20/131beefb49afb008-e6/s250x400/6d298fef536d7867e290a70664a401cc1ad0b7f6.jpg"],
 
@@ -4013,6 +4013,10 @@ var database = [
 ["audiobook", ["Die drei ??? 150: Geisterbucht"], "2010", [["2026 12 09", "2026 12 11"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
 
 ["audiobook", ["Die drei ??? 151: Schwarze Sonne"], "2011", [["2026 12 16", "2026 12 20"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["film", ["National Lampoon's Christmas Vacation", "Schöne Bescherung"], "1989", ["2026 12 20"], 6, ["ger"], ["comedy"], ["bini", "syl", "je"], [], ["Jeremiah S. Chechik"], ["Juliette Lewis", "Johnny Galecki"], "https://64.media.tumblr.com/9a26c9a0bfc1ef6a9722fa2226bb4d79/106218e32bc109cf-9d/s250x400/4fec0bd4f5c9e0caa433b197ef3c548bfec62537.jpg"],
+
+["film", ["Unabomber"], "2026", ["2026 12 22"], 6, ["ger"], ["biography", "crime", "drama"], [], ["Netflix"], ["Janus Metz"], ["Russell Crowe", "Shailene Woodley", "Jacob Tremblay", "Annabelle Wallis", "Alexander Ludwig", "Marc Menchaca", "Mark Camacho"], "https://64.media.tumblr.com/4d324552978850e3b52ebbd35c6ebee1/d9ad1b38800892ed-fd/s250x400/ea0ac71425e8fd22ec39283a55edf0622640249b.jpg"],
 
 ["audiobook", ["Die drei ??? 152: Skatboardfieber"], "2011", [["2026 12 24", "2026 12 27"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
 
