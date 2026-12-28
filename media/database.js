@@ -89,7 +89,7 @@ var database = [
 	        
 ["film", ["Shaun of the Dead"], "2004", ["2015 06 24", "2017 12 17", "2018 09 20"], 7, ["ger"], ["comedy", "horror"], ["lukas", "bini", "nico"], ["Blood and Ice Cream"], ["Edgar Wright"], ["Simon Pegg", "Bill Nighy", "Martin Freeman", "Nick Frost"], "https://49.media.tumblr.com/9f4ab1d647d50d031dd3a3ee5cd5d91d/tumblr_nzq2o2wMIN1v2s5upo1_250.jpg"],
 
-["film", ["Submarine"], "2010", ["2015 06 24", "2015 09 24"], 8, ["ger"], ["comedy", "drama", "romance"], [], [], ["Richard Ayoade"], ["Noah Taylor", "Craig Roberts"], "https://40.media.tumblr.com/7d0c3deba109f7639140c1156434d51a/tumblr_nzq2ojum4c1v2s5upo1_250.jpg"],
+["film", ["Submarine"], "2010", ["2015 06 24", "2015 09 24"], 8, ["ger"], ["comedy", "drama", "romance"], [], [], ["Richard Ayoade"], ["Noah Taylor", "Craig Roberts", "Gemma Chan"], "https://40.media.tumblr.com/7d0c3deba109f7639140c1156434d51a/tumblr_nzq2ojum4c1v2s5upo1_250.jpg"],
 	        
 ["film", ["50/50", "50/50: Freunde fürs (Über)Leben"], "2011", ["2015 07 12"], 6, ["ger"], ["comedy", "drama"], [], [], ["Jonathan Levine"], ["Joseph Gordon-Levitt", "Seth Rogen", "Anna Kendrick", "Bryce Dallas Howard"], "https://40.media.tumblr.com/b0e652531c5a3953a573b8b41344a3ca/tumblr_nzq2qbuRr31v2s5upo1_250.jpg"],
 	        
@@ -478,7 +478,7 @@ var database = [
 	        
 ["film", ["The Lone Ranger", "Lone Ranger"], "2013", ["2016 05 18"], 7, ["ger"], ["action", "adventure"], [], ["Kino"], ["Gore Verbinski"], ["Johnny Depp", "Helena Bonham Carter", "Timothy V. Murphy", "Tom Wilkinson", "Armie Hammer"], "https://66.media.tumblr.com/b72b7ac883c73df6095b029a50c90714/tumblr_o7dqnaXYUS1v2s5upo1_250.jpg"],
 	        
-["film", ["Into the Woods"], "2014", ["2015 11 08"], 6, ["ger"], ["adventure", "comedy", "musical"], [], [], ["Rob Marshall"], ["Anna Kendrick", "James Corden", "Emily Blunt", "Meryl Streep", "Johnny Depp"], "https://66.media.tumblr.com/5fa624946c153eb5d4f26a51df4a3d23/tumblr_px6zzvV1dl1v2s5upo1_250.jpg"],
+["film", ["Into the Woods"], "2014", ["2015 11 08"], 6, ["ger"], ["adventure", "comedy", "musical"], [], [], ["Rob Marshall"], ["Anna Kendrick", "James Corden", "Emily Blunt", "Meryl Streep", "Johnny Depp", "Chris Pine"], "https://66.media.tumblr.com/5fa624946c153eb5d4f26a51df4a3d23/tumblr_px6zzvV1dl1v2s5upo1_250.jpg"],
 	        
 ["film", ["Fantastic Beasts and Where to Find Them", "Phantastische Tierwesen und wo sie zu finden sind"], "2016", ["2017 04 09"], 7, ["ger"], ["adventure", "family", "fantasy"], [], ["Harry Potter"], ["David Yates"], ["Eddie Redmayne", "Johnny Depp", "Carmen Ejogo", "Alison Sudol"], "https://68.media.tumblr.com/d4343ba1c8e8316a0c092f6ab0c428e9/tumblr_ooakfjefTV1v2s5upo1_250.jpg"],
 	        
@@ -564,7 +564,7 @@ var database = [
 	        
 ["film", ["Steinzeit – Das Experiment: Steinzeit-Kinder"], "2007", ["2020 09 14"], 5, ["ger"], ["reality-tv", "documentary"], [], ["DVD"], [], [], "https://64.media.tumblr.com/8bb35e0c8e0aabdde9b04cbf5c90ee94/dabfd6ff7b8b7930-bb/s250x400/092f4f016e091d45e0ac36f95806b311eebccfae.jpg"],
 	        
-["film", ["Transformers: The Last Knight", "Transformers 5: The Last Knight"], "2017", ["2017 07 19"], 8, ["ger"], ["action", "adventure"], ["bini"], ["Transformers", "Kino"], ["Michael Bay"], ["Mark Wahlberg", "Anthony Hopkins", "Josh Duhamel", "Stanley Tucci", "Steve Buscemi", "John Goodman", "Omar Sy", "Martin McCreadie", "Isabela Merced", "Benjamin Flores Jr."], "https://66.media.tumblr.com/aeaef5ce22de525ce1bdf7e9d1e811d9/tumblr_pxnkebxWTN1v2s5upo1_250.jpg"],
+["film", ["Transformers: The Last Knight", "Transformers 5: The Last Knight"], "2017", ["2017 07 19"], 8, ["ger"], ["action", "adventure"], ["bini"], ["Transformers", "Kino"], ["Michael Bay"], ["Mark Wahlberg", "Anthony Hopkins", "Josh Duhamel", "Stanley Tucci", "Steve Buscemi", "John Goodman", "Omar Sy", "Martin McCreadie", "Isabela Merced", "Benjamin Flores Jr.", "Gemma Chan"], "https://66.media.tumblr.com/aeaef5ce22de525ce1bdf7e9d1e811d9/tumblr_pxnkebxWTN1v2s5upo1_250.jpg"],
 	        
 ["film", ["Zombieland"], "2009", ["2017 07 31"], 7, ["ger"], ["adventure", "comedy", "fantasy", "horror"], ["nico", "sai", "jenny"], [], ["Ruben Fleischer"], ["Jesse Eisenberg", "Woody Harrelson", "Emma Stone", "Abigail Breslin", "Bill Murray"], "https://66.media.tumblr.com/6b6285b5a200e3a84ba7b3255787e593/tumblr_pxnkhdoJuQ1v2s5upo1_250.jpg"],
 	        
@@ -1068,7 +1068,7 @@ var database = [
 	        
 ["film", ["Looper"], "2012", ["2016 01 07"], 9, ["ger"], ["action", "drama", "sci-fi"], ["bini"], [], ["Rian Johnson"], ["Joseph Gordon-Levitt", "Bruce Willis", "Emily Blunt", "Paul Dano", "Jeff Daniels"], "https://40.media.tumblr.com/16bcaeee0c0977a6b21a3b8b0ece8512/tumblr_o0n7utSozh1v2s5upo1_250.jpg"],
 	        
-["film", ["The Interview"], "2014", ["2016 01 28"], 2, ["ger"], ["action", "adventure", "comedy"], [], [], ["Evan Goldberg", "Seth Rogen"], ["Seth Rogen", "James Franco", "Lizzy Caplan", "Randall Park", "Joseph Gordon-Levitt", "Eminem", "Emma Stone"], "https://49.media.tumblr.com/229979bb34bf3d9e30e912e6df5719e7/tumblr_o1ohkdxqmf1v2s5upo1_250.jpg"],
+["film", ["The Interview"], "2014", ["2016 01 28"], 2, ["ger"], ["action", "adventure", "comedy"], [], [], ["Evan Goldberg", "Seth Rogen"], ["Seth Rogen", "James Franco", "Lizzy Caplan", "Randall Park", "Joseph Gordon-Levitt", "Eminem", "Emma Stone", "Timothy Simons"], "https://49.media.tumblr.com/229979bb34bf3d9e30e912e6df5719e7/tumblr_o1ohkdxqmf1v2s5upo1_250.jpg"],
 	        
 ["film", ["Hick", "Runaway Girl"], "2011", ["2015 09 02"], 5, ["ger"], ["comedy", "drama"], [], [], ["Derick Martini"], ["Chloë Grace Moretz", "Eddie Redmayne", "Alec Baldwin", "Blake Lively"], "https://37.media.tumblr.com/533f1e086c366988b8c1900ee0c5ef2e/tumblr_o0p3bzW7ZY1v2s5upo1_250.jpg"],
 	        
@@ -1408,7 +1408,7 @@ var database = [
 	        
 ["film", ["Ballet Shoes"], "2007", ["2016 08 01"], 7, ["ger"], ["drama", "family"], [], [], ["Sandra Goldbacher"], ["Emma Watson", "Richard Griffiths", "Lucy Boynton"], "https://66.media.tumblr.com/17ef638bc1cbb1b06f2225b8b443c707/tumblr_ob9xdm3HXS1v2s5upo1_250.jpg"],
 	        
-["film", ["Goosebumps", "Gänsehaut"], "2015", ["2016 08 01", "2024 05 25"], 6, ["ger"], ["adventure", "comedy"], [], [], ["Rob Letterman"], ["Jack Black", "Dylan Minnette", "Odeya Rush", "Halston Sage", "Ella Wahlestedt", "Ken Marino"], "https://66.media.tumblr.com/950658e4f27fe37c0ea0b9d043f43cd3/tumblr_ob8tv872gs1v2s5upo1_250.jpg"],
+["film", ["Goosebumps", "Gänsehaut"], "2015", ["2016 08 01", "2024 05 25"], 6, ["ger"], ["adventure", "comedy"], [], [], ["Rob Letterman"], ["Jack Black", "Dylan Minnette", "Odeya Rush", "Halston Sage", "Ella Wahlestedt", "Ken Marino", "Timothy Simons"], "https://66.media.tumblr.com/950658e4f27fe37c0ea0b9d043f43cd3/tumblr_ob8tv872gs1v2s5upo1_250.jpg"],
 	        
 ["film", ["Esther", "Die Bibel - Esther"], "1999", ["2016 07 27"], 5, ["eng"], ["biography", "drama"], [], [], ["Raffaele Mertes"], [], "https://66.media.tumblr.com/507e1e2b919157a0f78da9765e82b233/tumblr_oaze55JB9l1v2s5upo1_250.jpg"],
 	        
@@ -1540,7 +1540,7 @@ var database = [
 
 ["series", ["Candy Online"], "2019", [["2020 10 16", "2020 11 18", "S1E1-S1E2"]], 0, ["man"], [], [], ["Netflix", "dropped"], [], [], "https://64.media.tumblr.com/6f875a83a6e380cba20e1e5fce74070f/b4e9753e631c19a2-fa/s250x400/2c8032825e6bd6566cd9f7a1d291e5d98e15f22b.jpg"],
 
-["film", ["Fantastic Beasts: The Crimes of Grindelwald", "Phantastische Tierwesen: Grindelwalds Verbrechen"], "2018", ["2020 10 16"], 6, ["ger"], ["adventure", "family"], [], ["Harry Potter", "Netflix"], ["David Yates"], ["Johnny Depp", "Carmen Ejogo", "Eddie Redmayne", "Callum Turner", "Jude Law", "Alison Sudol", "Claudia Kim", "Ólafur Darri Ólafsson", "Jamie Campbell Bower"], "https://64.media.tumblr.com/7d27499772f45466df494174c9b0affa/adccec2fb135d417-ad/s250x400/4d8c0d5b74a03b5b413dcceeaa5942e219ed1bc6.jpg"],
+["film", ["Fantastic Beasts: The Crimes of Grindelwald", "Phantastische Tierwesen: Grindelwalds Verbrechen"], "2018", ["2020 10 16"], 6, ["ger"], ["adventure", "family"], [], ["Harry Potter", "Netflix"], ["David Yates"], ["Johnny Depp", "Carmen Ejogo", "Eddie Redmayne", "Callum Turner", "Jude Law", "Alison Sudol", "Claudia Kim", "Ólafur Darri Ólafsson", "Jamie Campbell Bower", "Gemma Chan"], "https://64.media.tumblr.com/7d27499772f45466df494174c9b0affa/adccec2fb135d417-ad/s250x400/4d8c0d5b74a03b5b413dcceeaa5942e219ed1bc6.jpg"],
 
 ["film", ["365 Days", "365 Days", "365 dni"], "2020", ["2020 10 16"], 3, ["ger"], ["drama", "romance"], [], ["Netflix", "dropped"], ["Barbara Bialowas", "Tomasz Mandes"], [], "https://64.media.tumblr.com/2c85edd45ebeb256d326495aabbd856a/eb98e46994706b23-cc/s250x400/cbcb89dbd1400195572e5190bbcf56acfd0fe402.jpg"],
 
@@ -1684,7 +1684,7 @@ var database = [
 
 ["film", ["KanColle: The Movie", "Kantai Collection: KanColle Movie"], "2016", [["2020 12 31", "2021 01 03"]], 7, ["jap"], ["anime", "action"], [], ["Kantai Collection", "KanColle"], ["Keizô Kusakawa"], [], "https://64.media.tumblr.com/a447c9f6d8a7c8d7d0a2a0833c0d282e/b02d8f292f5b4614-e3/s250x400/02d83c1d81f532e207e2a240ad6951157f82212d.jpg"],
 
-["series", ["The Alienist", "Die Einkreisung"], ["2018", "2020"], [["2020 12 31", "2021 01 03", "S1"], ["2021 01 05", "2021 01 14", "S2"], ["2023 12 21", "2023 12 23", "S1"]], 8, ["ger"], ["crime", "drama"], [], ["Kreizler Series", "Netflix", "fav"], ["Hossein Amini", "Amy Berg", "Stuart Carolan"], ["Daniel Brühl", "Luke Evans", "Dakota Fanning", "Ted Levine", "Martin McCreadie", "Lara Pulver", "Bill Heck", "Brooke Carter", "Nicola Stephenson"], "https://64.media.tumblr.com/71ab538cd41671bc3c008d7452b33420/d6035eae3c5d56bf-b7/s250x400/b3e91ecd7b08bee60651d960f8dde88599b41458.jpg"],
+["series", ["The Alienist", "Die Einkreisung"], ["2018", "2020"], [["2020 12 31", "2021 01 03", "S1"], ["2021 01 05", "2021 01 14", "S2"], ["2023 12 21", "2023 12 23", "S1"]], 8, ["ger"], ["crime", "drama"], [], ["Kreizler Series", "Netflix", "fav"], ["Hossein Amini", "Amy Berg", "Stuart Carolan"], ["Daniel Brühl", "Luke Evans", "Dakota Fanning", "Ted Levine", "Martin McCreadie", "Lara Pulver", "Bill Heck", "Brooke Carter", "Nicola Stephenson", "Douglas Smith"], "https://64.media.tumblr.com/71ab538cd41671bc3c008d7452b33420/d6035eae3c5d56bf-b7/s250x400/b3e91ecd7b08bee60651d960f8dde88599b41458.jpg"],
 
 ["film", ["(T)Raumschiff Surprise - Periode 1"], "2004", ["2020 12 31", "2023 12 31"], 7, ["ger"], ["comedy", "sci-fi"], ["bini", "syl", "je"], ["Netflix"], ["Michael Herbig"], ["Michael Herbig", "Rick Kavanian", "Christian Tramitz", "Anja Kling", "Til Schweiger", "Sky du Mont", "Christoph Maria Herbst"], "https://64.media.tumblr.com/1721a3c2cb768685026d6612f04cec82/6ea36aafa3c6e7ab-ec/s250x400/739b2425416b1467ca52a2be4cb52d42d4e5cdb2.jpg"],
 
@@ -3078,7 +3078,7 @@ var database = [
 
 ["film", ["Nightmare Alley"], "2021", ["2024 10 05"], 5, ["ger"], ["crime", "drama"], [], ["Disney+"], ["Guillermo del Toro"], ["Bradley Cooper", "Cate Blanchett", "Willem Dafoe", "Rooney Mara", "Ron Perlman", "David Strathairn", "Toni Collette", "Richard Jenkins"], "https://64.media.tumblr.com/52f041538abc36fbf400b03b75783bcf/7a18565ac03abc2b-9c/s250x400/be2e0a25a1c28e6888d413ef2bd25c38e5cd0359.jpg"],
 
-["film", ["Dungeons & Dragons: Honor Among Thieves", "Dungeons & Dragons: Ehre unter Dieben"], "2023", ["2024 10 05"], 8, ["ger"], ["action", "adventure"], ["bini"], ["Netflix"], ["John Francis Daley", "Jonathan Goldstein"], ["Michelle Rodriguez", "Justice Smith", "Sophia Lillis", "Hugh Grant", "Chloe Coleman", "Bradley Cooper", "Regé-Jean Page"], "https://64.media.tumblr.com/a970bf8a0dbca4b21cabaccf4b1fcfc8/9cfbae3815cc07a7-10/s250x400/9c240145d154edf22ff956acd95125dfc3d48e42.jpg"],
+["film", ["Dungeons & Dragons: Honor Among Thieves", "Dungeons & Dragons: Ehre unter Dieben"], "2023", ["2024 10 05"], 8, ["ger"], ["action", "adventure"], ["bini"], ["Netflix"], ["John Francis Daley", "Jonathan Goldstein"], ["Michelle Rodriguez", "Justice Smith", "Sophia Lillis", "Hugh Grant", "Chloe Coleman", "Bradley Cooper", "Regé-Jean Page", "Chris Pine"], "https://64.media.tumblr.com/a970bf8a0dbca4b21cabaccf4b1fcfc8/9cfbae3815cc07a7-10/s250x400/9c240145d154edf22ff956acd95125dfc3d48e42.jpg"],
 
 ["film", ["Black Swan"], "2010", ["2024 10 06"], 4, ["ger"], ["drama", "thriller"], [], ["Disney+"], ["Darren Aronofsky"], ["Natalie Portman", "Mila Kunis", "Winona Ryder"], "https://64.media.tumblr.com/700a91a5971aeaa25bb74eafc51ddd96/9e6696cf53ce3fa9-f5/s250x400/804b27301d5d5ba8816bf35c382545055711e9fa.jpg"],
 
@@ -3312,7 +3312,7 @@ var database = [
 
 ["series", ["Adolescence"], "2025", [["2025 07 18", "2025 07 19", "S1"]], 7, ["ger"], ["crime", "drama"], [], ["Netflix"], ["Stephen Graham", "Jack Thorne"], ["Stephen Graham"], "https://64.media.tumblr.com/b1ccc0b0a072467b3ae6697109ddb25f/75c355350738ffa9-2d/s250x400/28b99639b695246ae4878018ee37400088603714.jpg"],
 
-["series", ["Percy Jackson and the Olympians"], "2023", [["2025 07 19", "S1"], ["2026 01 24", "S2"]], 6, ["ger"], ["action", "adventure"], ["jessie"], ["Disney+"], ["Rick Riordan", "Jonathan E. Steinberg"], ["Walker Scobell", "Aryan Simhadri", "Tamara Smart"], "https://64.media.tumblr.com/86f876e8619e073ce7ed62c55cb92fa5/5e2d619944a88933-d2/s250x400/d99db9393559f1a46c843bfd665ae8f503f06f15.jpg"],
+["series", ["Percy Jackson and the Olympians"], ["2023", "2026"], [["2025 07 19", "S1"], ["2026 01 24", "S2"]], 6, ["ger"], ["action", "adventure"], ["jessie"], ["Disney+"], ["Rick Riordan", "Jonathan E. Steinberg"], ["Walker Scobell", "Aryan Simhadri", "Tamara Smart", "Timothy Simons"], "https://64.media.tumblr.com/86f876e8619e073ce7ed62c55cb92fa5/5e2d619944a88933-d2/s250x400/d99db9393559f1a46c843bfd665ae8f503f06f15.jpg"],
 
 ["film", ["Zombies 4: Dawn of the Vampires"], "2025", ["2025 07 20"], 7, ["ger"], ["musical", "adventure", "comedy", "family"], ["bini"], ["Disney+"], ["Paul Hoen"], ["Meg Donnelly", "Milo Manheim"], "https://64.media.tumblr.com/8e486537d6c3c4ad8102c0ccafa23a5d/d136ac2163792b4f-f3/s250x400/eccee96c05317c5d5ee59f52fbe2fa547178c0df.jpg"],
 
@@ -4001,6 +4001,8 @@ var database = [
 ["audiobook", ["Die drei ??? 145: und die Rache der Samurai"], "2009", ["", ["2026 12 02", "2026 12 03"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
 
 ["audiobook", ["Die drei ??? 146: Der Biss der Bestie"], "2009", ["", ["2026 12 03", "2026 12 04"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["film", ["Don't Worry Darling"], "2022", ["2026 12 05"], 6, ["ger"], ["drama", "mystery", "thriller"], [], ["Netflix"], ["Olivia Wilde"], ["Florence Pugh", "Harry Styles", "Chris Pine", "Olivia Wilde", "KiKi Layne", "Gemma Chan", "Douglas Smith", "Timothy Simons"], "https://64.media.tumblr.com/99b0a165c44a77e0631795d2ac9f3766/f6a6a4bb3808d66f-7f/s250x400/02a8e3be53ad75d20ce945eac17ffc39d88ba276.jpg"],
 
 ["audiobook", ["Die drei ??? 147: Grusel auf Campell Castle"], "2009", [["2026 12 05", "2026 12 06"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
 
