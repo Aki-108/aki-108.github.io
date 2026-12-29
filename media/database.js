@@ -474,7 +474,7 @@ var database = [
 	        
 ["film", ["Dark Shadows"], "2012", ["2016 10 19", "2017 10 31", "2023 08 19"], 7, ["ger"], ["comedy", "fantasy"], ["bini", "nico", "sai"], ["Netflix"], ["Tim Burton"], ["Johnny Depp", "Michelle Pfeiffer", "Helena Bonham Carter", "Eva Green", "Chloë Grace Moretz", "Hannah Murray", "Christopher Lee", "Jackie Earle Haley", "Bella Heathcote"], "https://66.media.tumblr.com/72d7e1d695f1143db14cbb78f9caf1c0/tumblr_ofc9wvl12p1v2s5upo1_250.jpg"],
 	        
-["film", ["Transcendence"], "2014", ["2017 01 27", "2020 06 13"], 7, ["ger"], ["action", "drama", "sci-fi"], [], ["Netflix"], ["Wally Pfister"], ["Johnny Depp", "Morgan Freeman", "Clifton Collins Jr.", "Xander Berkeley", "Rebecca Hall", "Kate Mara", "Paul Bettany"], "https://68.media.tumblr.com/e20c6018d6932df10e90da04ffe4e8cd/tumblr_okjl5qW5Ou1v2s5upo1_250.jpg"],
+["film", ["Transcendence"], "2014", ["2017 01 27", "2020 06 13"], 7, ["ger"], ["action", "drama", "sci-fi"], [], ["Netflix"], ["Wally Pfister"], ["Johnny Depp", "Morgan Freeman", "Clifton Collins Jr.", "Xander Berkeley", "Rebecca Hall", "Kate Mara", "Paul Bettany", "Cole Hauser"], "https://68.media.tumblr.com/e20c6018d6932df10e90da04ffe4e8cd/tumblr_okjl5qW5Ou1v2s5upo1_250.jpg"],
 	        
 ["film", ["The Lone Ranger", "Lone Ranger"], "2013", ["2016 05 18"], 7, ["ger"], ["action", "adventure"], [], ["Kino"], ["Gore Verbinski"], ["Johnny Depp", "Helena Bonham Carter", "Timothy V. Murphy", "Tom Wilkinson", "Armie Hammer"], "https://66.media.tumblr.com/b72b7ac883c73df6095b029a50c90714/tumblr_o7dqnaXYUS1v2s5upo1_250.jpg"],
 	        
@@ -2117,7 +2117,7 @@ var database = [
 
 ["film", ["Me and Earl and the Dying Girl", "Ich und Earl und das Mädchen"], "2015", ["2022 01 28"], 8, ["ger"], ["comedy", "drama"], [], ["Disney+"], ["Alfonso Gomez-Rejon"], ["Thomas Mann", "Olivia Cooke", "Nick Offerman", "Jon Bernthal", "Molly Shannon"], "https://64.media.tumblr.com/fcbbf0b90a972aed4342e3df35b7b64e/db1c743d0df07a65-8d/s250x400/14aaf7c7e1ec8cca8d86c18b91e15907cd7586fc.jpg"],
 
-["film", ["A Good Day to Die Hard", "Stirb langsam - Ein guter Tag zum Sterben"], "2013", ["2022 01 29"], 3, ["ger"], ["action", "thriller"], ["bini"], ["Disney+"], ["John Moore"], ["Bruce Willis", "Mary Elizabeth Winstead", "Jai Courtney"], "https://64.media.tumblr.com/41094adbec3724a373dd85cbbfdf36be/d65b1ef0b4cbce77-b3/s250x400/39bbf4649f62eaec72aec88fc4a0feaf6440175e.jpg"],
+["film", ["A Good Day to Die Hard", "Stirb langsam - Ein guter Tag zum Sterben"], "2013", ["2022 01 29"], 3, ["ger"], ["action", "thriller"], ["bini"], ["Disney+"], ["John Moore"], ["Bruce Willis", "Mary Elizabeth Winstead", "Jai Courtney", "Cole Hauser"], "https://64.media.tumblr.com/41094adbec3724a373dd85cbbfdf36be/d65b1ef0b4cbce77-b3/s250x400/39bbf4649f62eaec72aec88fc4a0feaf6440175e.jpg"],
 
 ["audiobook", ["The Wonderful Wizard of Oz", "Der Zauberer von Oz"], "1900", [["2022 02 01", "2022 02 03"]], 6, ["eng"], ["fantasy"], [], ["Oz", "LibriVox"], ["L. Frank Baum"], ["Sibella Denton", "jenny", "Sibella", "Kaffen", "DSayers", "padraigo", "Annoying Twit", "aradlaw", "Iowajones", "earthcalling", "Ernst Pattynama", "Symmie", "RuthieG", "Hayflake", "jeremiahbritt", "echobase77", "niamh", "joyseternal", "henry", "staticstasy", "victoria_8674", "MHAIJH85", "sadclown", "chris123", "ReadsALott", "Henry Frigon", "David Lawrence", "Patrick", "Jenny Lundak", "Jennifer Stearns", "Mark F. Smith", "Kara Shallenberg", "Denny Sayers", "Padraig O'hIceadha", "Chris Jones", "Linda McDaniel", "David Barnes", "Scotty", "Anna Roberts", "Diane Dunn", "Chris Moerz"], "https://64.media.tumblr.com/ec1e26fe837efe93be3e4d6169ca23e6/ef98f18f18541d8b-e4/s250x400/25b3afd6f429f6f2d018ea254fe405442812cb83.jpg"],
 
@@ -2702,7 +2702,7 @@ var database = [
 
 ["film", ["Queen of Niendorf", "Königin von Niendorf"], "2017", ["2023 08 26"], 7, ["ger"], ["family"], [], ["bibliothek"], ["Joya Thome"], [], "https://64.media.tumblr.com/c904abfa9427f6f7e1a13140efe2fd89/dd124705e623c908-9c/s250x400/e7b5590b13cfc43a8a06ce3bdcef20df52cc5067.jpg"],
 
-["film", ["Good Will Hunting", "Good Will Hunting: Der gute Will Hunting"], "1997", ["2023 09 02", "2025 09 12"], 9, ["eng", "ger"], ["drama", "romance"], ["bini", "mai"], ["Netflix"], ["Gus Van Sant"], ["Matt Damon", "Stellan Skarsgård", "Minnie Driver", "Robin Williams", "Ben Affleck"], "https://64.media.tumblr.com/001a30349ff3fbf59832105848e9b8ed/5af3bb044b132d0f-7d/s250x400/62b78d0c1e763a47fec18abd1e6324b3b24c51b2.jpg"],
+["film", ["Good Will Hunting", "Good Will Hunting: Der gute Will Hunting"], "1997", ["2023 09 02", "2025 09 12"], 9, ["eng", "ger"], ["drama", "romance"], ["bini", "mai"], ["Netflix"], ["Gus Van Sant"], ["Matt Damon", "Stellan Skarsgård", "Minnie Driver", "Robin Williams", "Ben Affleck", "Cole Hauser"], "https://64.media.tumblr.com/001a30349ff3fbf59832105848e9b8ed/5af3bb044b132d0f-7d/s250x400/62b78d0c1e763a47fec18abd1e6324b3b24c51b2.jpg"],
 
 ["series", ["Die drei !!!"], "2023", [["2023 09 07", "2023 09 17", "S1"]], 8, ["ger"], ["crime"], [], ["Disney+"], ["Sina Flammang", "Doris Laske"], [], "https://64.media.tumblr.com/93ceeb11676971f09183ffc8566249b7/cc72d70a7e8c3a83-68/s250x400/9b3e23942e363fc9a2560d955aabd31c7be3f04b.jpg"],
 
@@ -2830,7 +2830,7 @@ var database = [
 
 ["film", ["Salt"], "2010", ["2023 12 09"], 7, ["ger"], ["action", "thriller"], ["bini", "syl"], ["Netflix"], ["Phillip Noyce"], ["Angelina Jolie", "Liev Schreiber", "Chiwetel Ejiofor", "August Diehl", "Mike Colter"], "https://64.media.tumblr.com/2b852132be6a8890890ac5f60e57c70b/8ef1c42b387c2598-e4/s250x400/7a835bd00c35da3cc4597aa68439b720465f8b8e.jpg"],
 
-["film", ["The Transporter"], "2002", ["2023 12 09"], 5, ["ger"], ["action", "crime"], ["bini"], ["Netflix"], ["Louis Leterrier", "Corey Yuen"], ["Jason Statham"], "https://64.media.tumblr.com/f2fbe77df38c0d3495c8a83d2ed8f0a9/86d586b5ef660b46-79/s250x400/8857598890cea29c32ca6aa64d9fa13479a08f18.jpg"],
+["film", ["The Transporter"], "2002", ["2023 12 09"], 5, ["ger"], ["action", "crime"], ["bini"], ["Netflix"], ["Louis Leterrier", "Corey Yuen"], ["Jason Statham", "Matt Schulze"], "https://64.media.tumblr.com/f2fbe77df38c0d3495c8a83d2ed8f0a9/86d586b5ef660b46-79/s250x400/8857598890cea29c32ca6aa64d9fa13479a08f18.jpg"],
 
 ["film", ["Kabhi Alvida Naa Kehna", "Kabhi alvida naa kehna - Never Say Goodbye"], "2006", ["2023 12 10"], 0, ["hin"], ["drama", "romance", "bollywood"], ["bini"], ["Netflix"], ["Karan Johar"], ["Amitabh Bachchan", "Shah Rukh Khan", "Rani Mukerji"], "https://64.media.tumblr.com/05fa9c2f141c703f4a529d0349e8c505/0b4487ef147abeca-8c/s250x400/051b4e6074da5918dcfb4da037377a07b03e8081.jpg"],
 
@@ -4019,6 +4019,10 @@ var database = [
 ["film", ["Unabomber"], "2026", ["2026 12 22"], 6, ["ger"], ["biography", "crime", "drama"], [], ["Netflix"], ["Janus Metz"], ["Russell Crowe", "Shailene Woodley", "Jacob Tremblay", "Annabelle Wallis", "Alexander Ludwig", "Marc Menchaca", "Mark Camacho"], "https://64.media.tumblr.com/4d324552978850e3b52ebbd35c6ebee1/d9ad1b38800892ed-fd/s250x400/ea0ac71425e8fd22ec39283a55edf0622640249b.jpg"],
 
 ["audiobook", ["Die drei ??? 152: Skatboardfieber"], "2011", [["2026 12 24", "2026 12 27"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+
+["film", ["The Fast and the Furious"], "2001", ["2026 12 25"], 6, ["ger"], ["action", "crime"], [], ["Fast and Furious"], ["Rob Cohen"], ["Paul Walker", "Vin Diesel", "Michelle Rodriguez", "Jordana Brewster", "Matt Schulze"], "https://64.media.tumblr.com/630487da7019090ce1188069a80828dc/aa0eabf9ceb91081-26/s250x400/ce743dc68926d3c420b4bee9eb116311a064e817.jpg"],
+
+["film", ["2 Fast 2 Furious"], "2003", ["2026 12 26"], 6, ["ger"], ["action", "crime"], [], ["Fast and Furious"], ["John Singleton"], ["Paul Walker", "Cole Hauser"], "https://64.media.tumblr.com/6bb74daa0612bce04ac2651497cdac46/92cbeec73ddb2486-66/s250x400/5bcabe15f8594ab3ba7199446b38a8c7d971403e.jpg"],
 
 ["audiobook", ["Die drei ??? 153: und das Fußballphantom"], "2011", [["2026 12 27", ""]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei ???", "watching"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"]
 
