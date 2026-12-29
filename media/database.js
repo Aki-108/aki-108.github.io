@@ -3312,8 +3312,8 @@ var database = [
 
 ["series", ["Adolescence"], "2025", [["2025 07 18", "2025 07 19", "S1"]], 7, ["ger"], ["crime", "drama"], [], ["Netflix"], ["Stephen Graham", "Jack Thorne"], ["Stephen Graham"], "https://64.media.tumblr.com/b1ccc0b0a072467b3ae6697109ddb25f/75c355350738ffa9-2d/s250x400/28b99639b695246ae4878018ee37400088603714.jpg"],
 
-["series", ["Percy Jackson and the Olympians"], ["2023", "2026"], [["2025 07 19", "S1"], ["2026 01 24", "S2"]], 6, ["ger"], ["action", "adventure"], ["jessie"], ["Disney+"], ["Rick Riordan", "Jonathan E. Steinberg"], ["Walker Scobell", "Aryan Simhadri", "Tamara Smart", "Timothy Simons"], "https://64.media.tumblr.com/86f876e8619e073ce7ed62c55cb92fa5/5e2d619944a88933-d2/s250x400/d99db9393559f1a46c843bfd665ae8f503f06f15.jpg"],
-
+["series", ["Percy Jackson and the Olympians"], ["2023", "2026"], [["2025 07 19", "S1"], ["2026 01 24", "S2"], ["2026 12 28", "S3"]], 7, ["ger"], ["action", "adventure"], ["jessie"], ["Disney+"], ["Rick Riordan", "Jonathan E. Steinberg"], ["Walker Scobell", "Aryan Simhadri", "Tamara Smart", "Timothy Simons"], "https://64.media.tumblr.com/86f876e8619e073ce7ed62c55cb92fa5/5e2d619944a88933-d2/s250x400/d99db9393559f1a46c843bfd665ae8f503f06f15.jpg"],
+/*S1: 6, S3: 8*/
 ["film", ["Zombies 4: Dawn of the Vampires"], "2025", ["2025 07 20"], 7, ["ger"], ["musical", "adventure", "comedy", "family"], ["bini"], ["Disney+"], ["Paul Hoen"], ["Meg Donnelly", "Milo Manheim"], "https://64.media.tumblr.com/8e486537d6c3c4ad8102c0ccafa23a5d/d136ac2163792b4f-f3/s250x400/eccee96c05317c5d5ee59f52fbe2fa547178c0df.jpg"],
 
 ["film", ["Brick"], "2025", ["2025 07 20"], 4, ["ger"], ["mystery", "drama"], [], ["Netflix"], ["Philip Koch"], ["Matthias Schweighöfer", "Ruby O. Fee", "Frederick Lau", "Sira-Anna Faal", "Murathan Muslu"], "https://64.media.tumblr.com/0f28faaa12bce9c61a073d2808410e16/0457a8817b784c91-97/s250x400/7a305e85ecb7150f1cd28091b4e60c09413a1d61.jpg"],
