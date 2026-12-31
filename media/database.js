@@ -3994,33 +3994,33 @@ var database = [
 
 ["film", ["The Hunger Games: Sunrise on the Reaping", "Die Tribute von Panem: Sunrise on the Reaping"], "2026", ["2026 11 28"], 7, ["ger"], ["action", "adventure"], ["bini"], ["Kino", "Hunger Games"], ["Francis Lawrence"], ["Mckenna Grace", "Glenn Close", "Jesse Plemons", "Kieran Culkin", "Ralph Fiennes", "Maya Hawke", "Kelvin Harrison Jr.", "Elle Fanning", "Woody Harrelson", "Jennifer Lawrence", "Josh Hutcherson", "Paloma Padrock"], "https://64.media.tumblr.com/dabd2dc4d3c7e8b5d2fe4747bbd66e62/1ee6128901c26f60-dc/s250x400/64349509b5d6505df4e2226b6d41014f8c0da990.jpg"],
 
-["audiobook", ["Die drei ??? 142: Tödliches Eis"], "2008", [["2026 11 28", "2026 11 30"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 142: Tödliches Eis"], "2008", [["2026 11 28", "2026 11 30"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/016fd8557ad8710c40a65e60c1769d1a/83a2bc279a99444e-5c/s250x400/3c2e4c290eea546daeb16b09c948f5627b2bf4b0.jpg"],
 
-["audiobook", ["Die drei ??? 143: und die Poker-Hölle"], "2008", [["2026 11 30", "2026 12 01"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 143: und die Poker-Hölle"], "2008", [["2026 11 30", "2026 12 01"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/b19ee9b61344394f12abda23cbe21029/f10f9ddd0b2bd9e9-40/s250x400/11dccb07d4679d762037265b7666b1f25e310c3f.jpg"],
 
-["audiobook", ["Die drei ??? 144: Zwillinge der Finsternis"], "2008", [["2026 12 01", "2026 12 02"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 144: Zwillinge der Finsternis"], "2008", [["2026 12 01", "2026 12 02"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/7798d9bf8cf821e14980dc8a6cade18a/8379f18ffcfcc7a2-8d/s250x400/36b8a887e8e423feb01db1fb26ff45d0b78ba4af.jpg"],
 
-["audiobook", ["Die drei ??? 145: und die Rache der Samurai"], "2009", ["", ["2026 12 02", "2026 12 03"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 145: und die Rache der Samurai"], "2009", ["", ["2026 12 02", "2026 12 03"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/a889524b04be9d4489469d0c352cbda4/c339675833a5a32c-91/s250x400/c85a14210a0812f5fe1be862a8ccaa8718f8790d.jpg"],
 
-["audiobook", ["Die drei ??? 146: Der Biss der Bestie"], "2009", ["", ["2026 12 03", "2026 12 04"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 146: Der Biss der Bestie"], "2009", ["", ["2026 12 03", "2026 12 04"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/b93c31cb0927acc4fb59599b5621a7fb/d44f0e3f460512a0-3e/s250x400/306b07d7f9419f5791b0069fe591e69c755ee367.jpg"],
 
 ["film", ["Don't Worry Darling"], "2022", ["2026 12 05"], 6, ["ger"], ["drama", "mystery", "thriller"], [], ["Netflix"], ["Olivia Wilde"], ["Florence Pugh", "Harry Styles", "Chris Pine", "Olivia Wilde", "KiKi Layne", "Gemma Chan", "Douglas Smith", "Timothy Simons"], "https://64.media.tumblr.com/99b0a165c44a77e0631795d2ac9f3766/f6a6a4bb3808d66f-7f/s250x400/02a8e3be53ad75d20ce945eac17ffc39d88ba276.jpg"],
 
-["audiobook", ["Die drei ??? 147: Grusel auf Campell Castle"], "2009", [["2026 12 05", "2026 12 06"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 147: Grusel auf Campell Castle"], "2009", [["2026 12 05", "2026 12 06"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/54e9f5b9f3db7cc1d01a83e614b244a9/ffee3803d30e84fe-16/s250x400/281b55ee53bba4ff22a13b837a9be34ae83d3d3e.jpg"],
 
-["audiobook", ["Die drei ??? 148: und die feurige Flut"], "2009", [["2026 12 06", "2026 12 07"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 148: und die feurige Flut"], "2009", [["2026 12 06", "2026 12 07"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/b792010e903e0d743a79e425b334f38e/05a1848af6f2477d-11/s250x400/d3382e484eb85c30f217391d6413dc25e8ae912b.jpg"],
 
-["audiobook", ["Die drei ??? 149: Der namenlose Gegner"], "2009", ["", "2026 12 08"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 149: Der namenlose Gegner"], "2009", ["", "2026 12 08"], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/8fb02a147a07395acb83f5faa38cccf4/bade9145396942e8-ba/s250x400/e1b53c47ff27bce653c78435401a9ac879d01fea.jpg"],
 
-["audiobook", ["Die drei ??? 150: Geisterbucht"], "2010", [["2026 12 09", "2026 12 11"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 150: Geisterbucht"], "2010", [["2026 12 09", "2026 12 11"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Astrid Vollenbruch"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/e2fdf4d6302bb90c5af04f72024ac109/14eeee50d299d28a-2b/s250x400/7a69b2bb2ba34688848556b112679be98396c42a.jpg"],
 
-["audiobook", ["Die drei ??? 151: Schwarze Sonne"], "2011", [["2026 12 16", "2026 12 20"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 151: Schwarze Sonne"], "2011", [["2026 12 16", "2026 12 20"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/0acc30e32f81fc51c037628ad9062f90/1fbcb14bf32831fa-f2/s250x400/e55b4a197d8712046693eba858f0dd681df1913a.jpg"],
 
 ["film", ["National Lampoon's Christmas Vacation", "Schöne Bescherung"], "1989", ["2026 12 20"], 6, ["ger"], ["comedy"], ["bini", "syl", "je"], [], ["Jeremiah S. Chechik"], ["Juliette Lewis", "Johnny Galecki"], "https://64.media.tumblr.com/9a26c9a0bfc1ef6a9722fa2226bb4d79/106218e32bc109cf-9d/s250x400/4fec0bd4f5c9e0caa433b197ef3c548bfec62537.jpg"],
 
 ["film", ["Unabomber"], "2026", ["2026 12 22"], 6, ["ger"], ["biography", "crime", "drama"], [], ["Netflix"], ["Janus Metz"], ["Russell Crowe", "Shailene Woodley", "Jacob Tremblay", "Annabelle Wallis", "Alexander Ludwig", "Marc Menchaca", "Mark Camacho"], "https://64.media.tumblr.com/4d324552978850e3b52ebbd35c6ebee1/d9ad1b38800892ed-fd/s250x400/ea0ac71425e8fd22ec39283a55edf0622640249b.jpg"],
 
-["audiobook", ["Die drei ??? 152: Skatboardfieber"], "2011", [["2026 12 24", "2026 12 27"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 152: Skatboardfieber"], "2011", [["2026 12 24", "2026 12 27"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Ben Nevis"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/c35a800ffabcdb332b005e29cb211a0b/a0b4cf6adff88318-a4/s250x400/12726317ab40d426104e0811c881337101ed7d86.jpg"],
 
 ["film", ["The Fast and the Furious"], "2001", ["2026 12 25"], 6, ["ger"], ["action", "crime"], [], ["Fast and Furious"], ["Rob Cohen"], ["Paul Walker", "Vin Diesel", "Michelle Rodriguez", "Jordana Brewster", "Matt Schulze"], "https://64.media.tumblr.com/630487da7019090ce1188069a80828dc/aa0eabf9ceb91081-26/s250x400/ce743dc68926d3c420b4bee9eb116311a064e817.jpg"],
 
@@ -4036,7 +4036,7 @@ var database = [
 
 ["film", ["Fast & Furious 7"], "2015", ["2026 12 27"], 5, ["ger"], ["action"], [], ["Fast and Furious", "Netflix"], ["James Wan"], ["Vin Diesel", "Paul Walker", "Jason Statham", "Michelle Rodriguez", "Jordana Brewster", "Dwayne Johnson", "Kurt Russell", "Nathalie Emmanuel", "Djimon Hounsou"], "https://64.media.tumblr.com/d6201c6fe19f2b63517fd975dc17c9ec/b67f3e13e456dca7-c4/s250x400/aafb92e6c1f50177f36ed369b904d6853b21e000.jpg"],
 
-["audiobook", ["Die drei ??? 153: und das Fußballphantom"], "2011", [["2026 12 27", "2026 12 29"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "image"],
+["audiobook", ["Die drei ??? 153: und das Fußballphantom"], "2011", [["2026 12 27", "2026 12 29"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/09a316f599f3c4819caae394620c1b20/04ee845e6b89a4de-55/s250x400/a385cd76054fc50923fdbcc1e1d9d4cda31b94cb.jpg"],
 
 ["film", ["The Fate of the Furious", "Fast & Furious 8"], "2017", ["2026 12 29"], 6, ["ger"], ["action", "crime"], [], ["Fast and Furious", "Netflix"], ["F. Gary Gray"], ["Vin Diesel", "Jason Statham", "Dwayne Johnson", "Michelle Rodriguez", "Charlize Theron", "Kurt Russell", "Nathalie Emmanuel", "Luke Evans", "Scott Eastwood"], "https://64.media.tumblr.com/12095a4096343d0ce2474c39fa4560fd/ad0c2f80345a0480-c9/s250x400/429dd0030e7eb5c2fc1bf00455e60f946ba110a6.jpg"]
 
