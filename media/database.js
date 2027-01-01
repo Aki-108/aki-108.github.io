@@ -582,7 +582,7 @@ var database = [
 	        
 ["film", ["Stand by Me", "Stand by Me: Das Geheimnis eines Sommers"], "1986", ["2015 09 10", "2016 09 25", "2025 10 05"], 9, ["ger", "eng"], ["adventure", "drama"], ["bini", "nico"], ["DVD"], ["Rob Reiner"], ["Jerry O'Connell", "Kiefer Sutherland"], "https://40.media.tumblr.com/bba18c1a5b52bf684b609263c5975760/tumblr_o0suhzhX1C1v2s5upo1_250.jpg"],
 	        
-["film", ["Pacific Rim"], "2013", ["2015 09 12", "2017 05 08"], 7, ["ger"], ["action", "adventure", "sci-fi"], ["bini", "nico"], [], ["Guillermo del Toro"], ["Clifton Collins Jr.", "Ron Perlman", "Burn Gorman", "Cathy Cavadini", "Michelle Lee", "Charlie Hunnam", "Heather Doerksen"], "https://37.media.tumblr.com/a3c61f7b93f5a2d2e91773e76711125d/tumblr_o3kcz4exSZ1v2s5upo1_250.jpg"],
+["film", ["Pacific Rim"], "2013", ["2015 09 12", "2017 05 08"], 7, ["ger"], ["action", "adventure", "sci-fi"], ["bini", "nico"], [], ["Guillermo del Toro"], ["Clifton Collins Jr.", "Ron Perlman", "Burn Gorman", "Cathy Cavadini", "Michelle Lee", "Charlie Hunnam", "Heather Doerksen", "Idris Elba"], "https://37.media.tumblr.com/a3c61f7b93f5a2d2e91773e76711125d/tumblr_o3kcz4exSZ1v2s5upo1_250.jpg"],
 	        
 ["film", ["Holes", "Das Geheimnis von Green Lake"], "2003", ["2015 09 26"], 5, ["ger"], ["adventure", "comedy"], [], [], ["Andrew Davis"], ["Sigourney Weaver", "Jon Voight", "Shia LaBeouf", "Dulé Hill", "Tim Blake Nelson"], "https://66.media.tumblr.com/ffc06fb1af6193586005bb6513d1568e/tumblr_ppxzedeXjF1v2s5upo1_250.jpg"],
 	        
@@ -1164,9 +1164,9 @@ var database = [
 	        
 ["film", ["The Incredible Hulk", "Der unglaubliche Hulk"], "2008", ["2016 03 28"], 6, ["ger"], ["action", "adventure"], [], ["Marvel", "Avengers"], ["Louis Leterrier"], ["Edward Norton", "Ty Burrell", "Robert Downey Jr.", "Stan Lee", "Tim Blake Nelson", "Liv Tyler"], "https://40.media.tumblr.com/aa18fbc04b06b5a539d26518bfe21a27/tumblr_o4rq5d438j1v2s5upo1_250.jpg"],
 	        
-["film", ["Thor"], "2011", ["2016 03 29"], 7, ["ger"], ["action", "adventure"], ["bini"], ["Marvel", "Avengers"], ["Kenneth Branagh"], ["Chris Hemsworth", "Natalie Portman", "Tom Hiddleston", "Anthony Hopkins", "Kat Dennings", "Clark Gregg", "Stan Lee", "Samuel L. Jackson", "Jeremy Renner", "Ray Stevenson", "Stellan Skarsgård", "Tadanobu Asano"], "https://49.media.tumblr.com/fd9020e7fe419b7fbe02f78f08454657/tumblr_o4srz0TS7k1v2s5upo1_250.jpg"],
+["film", ["Thor"], "2011", ["2016 03 29"], 7, ["ger"], ["action", "adventure"], ["bini"], ["Marvel", "Avengers"], ["Kenneth Branagh"], ["Chris Hemsworth", "Natalie Portman", "Tom Hiddleston", "Anthony Hopkins", "Kat Dennings", "Clark Gregg", "Stan Lee", "Samuel L. Jackson", "Jeremy Renner", "Ray Stevenson", "Stellan Skarsgård", "Tadanobu Asano", "Idris Elba"], "https://49.media.tumblr.com/fd9020e7fe419b7fbe02f78f08454657/tumblr_o4srz0TS7k1v2s5upo1_250.jpg"],
 	        
-["film", ["Thor: The Dark World", "Thor: The Dark Kingdom"], "2013", ["2016 03 29"], 7, ["ger"], ["action", "adventure"], [], ["Marvel", "Avengers"], ["Alan Taylor"], ["Chris Hemsworth", "Natalie Portman", "Tom Hiddleston", "Anthony Hopkins", "Kat Dennings", "Stan Lee", "Talulah Riley", "Chris Evans", "Ray Stevenson", "Stellan Skarsgård", "Tony Curran", "Tadanobu Asano"], "https://40.media.tumblr.com/31124e18faba414366fcb1b123bae479/tumblr_o4ss148JH71v2s5upo1_250.jpg"],
+["film", ["Thor: The Dark World", "Thor: The Dark Kingdom"], "2013", ["2016 03 29"], 7, ["ger"], ["action", "adventure"], [], ["Marvel", "Avengers"], ["Alan Taylor"], ["Chris Hemsworth", "Natalie Portman", "Tom Hiddleston", "Anthony Hopkins", "Kat Dennings", "Stan Lee", "Talulah Riley", "Chris Evans", "Ray Stevenson", "Stellan Skarsgård", "Tony Curran", "Tadanobu Asano", "Idris Elba"], "https://40.media.tumblr.com/31124e18faba414366fcb1b123bae479/tumblr_o4ss148JH71v2s5upo1_250.jpg"],
 	        
 ["film", ["Captain America: The First Avenger"], "2011", ["2016 03 29"], 7, ["ger"], ["action", "adventure"], ["bini"], ["Marvel", "Avengers"], ["Joe Johnston"], ["Chris Evans", "Tommy Lee Jones", "Stanley Tucci", "Samuel L. Jackson", "Toby Jones", "David Bradley", "Stan Lee", "Richard Armitage", "Sebastian Stan", "Hugo Weaving"], "https://49.media.tumblr.com/d795348c9ba0e4483f05147201ef6b24/tumblr_o4ugvkeV8b1v2s5upo1_250.jpg"],
 	        
@@ -1174,7 +1174,7 @@ var database = [
 	        
 ["film", ["The Avengers"], "2012", ["2016 03 30"], 8, ["ger"], ["action", "adventure", "sci-fi"], [], ["Marvel", "Avengers"], ["Joss Whedon"], ["Robert Downey Jr.", "Chris Evans", "Mark Ruffalo", "Chris Hemsworth", "Scarlett Johansson", "Jeremy Renner", "Tom Hiddleston", "Clark Gregg", "Samuel L. Jackson", "Gwyneth Paltrow", "Stan Lee", "Stellan Skarsgård", "Cobie Smulders"], "https://40.media.tumblr.com/e839ece28b91eb39db84c65d6f91ce90/tumblr_o4vbcpBprV1v2s5upo1_250.jpg"],
 	        
-["film", ["Avengers: Age of Ultron"], "2015", ["2016 03 30"], 8, ["ger"], ["action", "adventure", "sci-fi"], [], ["Marvel", "Avengers"], ["Joss Whedon"], ["Robert Downey Jr.", "Chris Hemsworth", "Mark Ruffalo", "Chris Evans", "Scarlett Johansson", "Jeremy Renner", "Samuel L. Jackson", "Anthony Mackie", "Stan Lee", "Claudia Kim", "Josh Brolin", "Stellan Skarsgård", "Cobie Smulders", "Aaron Taylor-Johnson", "Paul Bettany"], "https://49.media.tumblr.com/79f9900b954e67779949aa03af22e694/tumblr_o4wt23eSX41v2s5upo1_250.jpg"],
+["film", ["Avengers: Age of Ultron"], "2015", ["2016 03 30"], 8, ["ger"], ["action", "adventure", "sci-fi"], [], ["Marvel", "Avengers"], ["Joss Whedon"], ["Robert Downey Jr.", "Chris Hemsworth", "Mark Ruffalo", "Chris Evans", "Scarlett Johansson", "Jeremy Renner", "Samuel L. Jackson", "Anthony Mackie", "Stan Lee", "Claudia Kim", "Josh Brolin", "Stellan Skarsgård", "Cobie Smulders", "Aaron Taylor-Johnson", "Paul Bettany", "Idris Elba"], "https://49.media.tumblr.com/79f9900b954e67779949aa03af22e694/tumblr_o4wt23eSX41v2s5upo1_250.jpg"],
 	        
 ["film", ["Guardians of the Galaxy"], "2014", ["2016 05 09", "2016 10 16", "2017 12 26"], 7, ["ger"], ["action", "adventure", "sci-fi"], ["bini"], ["Marvel"], ["James Gunn"], ["Chris Pratt", "Zoe Saldana", "Bradley Cooper", "Karen Gillan", "Wyatt Oleff", "Stan Lee", "Josh Brolin", "Dave Bautista", "Djimon Hounsou", "Glenn Close", "Ralph Ineson"], "https://66.media.tumblr.com/5c4b5e161e5cf33b47ac14fab0f17a16/tumblr_o6xep3SJwt1v2s5upo1_250.jpg"],
 	        
@@ -2097,7 +2097,7 @@ var database = [
 
 ["film", ["Friendzone"], "2021", ["2022 01 08"], 5, ["ger"], ["comedy", "romance"], [], ["Netflix"], ["Charles Van Tieghem"], [], "https://64.media.tumblr.com/1a21a4d0767564112499f161fac6ed81/e537b0b1bd1b8426-ea/s250x400/22cab9c14e7fb6407cfc43946ceac125b35f23d3.jpg"],
 
-["book", ["Love, Stargirl"], "2007", [["2022 01 08", "2022 02 02"], ["2023 01 01", "2024 01 02"]], 9, ["eng"], ["young adult"], [], ["bby", "fav"], ["Jerry Spinelli"], [], "https://64.media.tumblr.com/b88bf55a159701d2594ed235c80d7f85/8914101fc7d1fd55-92/s250x400/1ec740cecb9c0912da50babb9d991f32d459a7cc.jpg"],
+["book", ["Love, Stargirl"], "2007", [["2022 01 08", "2022 02 02"], ["2023 01 01", "2024 01 02"], ["2027 01 01", ""]], 9, ["eng"], ["young adult"], [], ["bby", "fav", "watching"], ["Jerry Spinelli"], [], "https://64.media.tumblr.com/b88bf55a159701d2594ed235c80d7f85/8914101fc7d1fd55-92/s250x400/1ec740cecb9c0912da50babb9d991f32d459a7cc.jpg"],
 
 ["film", ["Red Notice"], "2021", ["2022 01 08"], 4, ["ger"], ["action", "comedy"], ["bini", "mai"], ["Netflix"], ["Rawson Marshall Thurber"], ["Dwayne Johnson", "Ryan Reynolds", "Ed Sheeran", "Ritu Arya", "Gal Gadot"], "https://64.media.tumblr.com/853d7ca93d2d4254a8dc3fb24a451fb0/fe600e07dca487a5-8f/s250x400/42d55efe3b567cb1382b901e104fed157f18b1f9.jpg"],
 
@@ -4038,7 +4038,15 @@ var database = [
 
 ["audiobook", ["Die drei ??? 153: und das Fußballphantom"], "2011", [["2026 12 27", "2026 12 29"]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen"], ["Marco Sonnleitner"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/09a316f599f3c4819caae394620c1b20/04ee845e6b89a4de-55/s250x400/a385cd76054fc50923fdbcc1e1d9d4cda31b94cb.jpg"],
 
-["film", ["The Fate of the Furious", "Fast & Furious 8"], "2017", ["2026 12 29"], 6, ["ger"], ["action", "crime"], [], ["Fast and Furious", "Netflix"], ["F. Gary Gray"], ["Vin Diesel", "Jason Statham", "Dwayne Johnson", "Michelle Rodriguez", "Charlize Theron", "Kurt Russell", "Nathalie Emmanuel", "Luke Evans", "Scott Eastwood"], "https://64.media.tumblr.com/12095a4096343d0ce2474c39fa4560fd/ad0c2f80345a0480-c9/s250x400/429dd0030e7eb5c2fc1bf00455e60f946ba110a6.jpg"]
+["film", ["The Fate of the Furious", "Fast & Furious 8"], "2017", ["2026 12 29"], 6, ["ger"], ["action", "crime"], [], ["Fast and Furious", "Netflix"], ["F. Gary Gray"], ["Vin Diesel", "Jason Statham", "Dwayne Johnson", "Michelle Rodriguez", "Charlize Theron", "Kurt Russell", "Nathalie Emmanuel", "Luke Evans", "Scott Eastwood"], "https://64.media.tumblr.com/12095a4096343d0ce2474c39fa4560fd/ad0c2f80345a0480-c9/s250x400/429dd0030e7eb5c2fc1bf00455e60f946ba110a6.jpg"],
+
+["film", ["Fast & Furious Presents: Hobbs & Shaw", "Fast & Furious: Hobbs & Shaw"], "2019", ["2026 12 30"], 6, ["ger"], ["action", "comedy"], [], ["Fast and Furious", "Netflix"], ["David Leitch"], ["Dwayne Johnson", "Jason Statham", "Idris Elba", "Vanessa Kirby", "Helen Mirren", "Eiza González", "Eddie Marsan", "Cliff Curtis", "Ryan Reynolds", "James Dryden"], "https://64.media.tumblr.com/54a98a9941e7e1c56fcc5afac9165fd0/a4f9e88322a83b6f-41/s250x400/6e20db6911960ae6929ed93f0f4ac46438ecd850.jpg"],
+
+["film", ["F9", "Fast & Furious 9"], "2021", ["2026 12 30"], 5, ["ger"], ["action", "crime"], [], ["Fast and Furious", "Netflix"], ["Justin Lin"], ["Vin Diesel", "Michelle Rodriguez", "Jordana Brewster", "Nathalie Emmanuel", "Charlize Theron", "John Cena", "Helen Mirren", "Kurt Russell"], "https://64.media.tumblr.com/91fe774a135d4efba934dbecf414573f/172601792e59db31-78/s250x400/239585209035652ada8ac18310c055110cf51755.jpg"],
+
+["series", ["Ghost Stories", "Ghost Stories in School", "Gakkô no kaidan"], ["2000", "2001"], [["2026 12 30", "", "S1"]], 0, ["ger"], ["anime", "comedy", "fantasy", "mystery", "supernatural"], ["bini", "nico"], ["YouTube", "watching"], [], [], "https://64.media.tumblr.com/8a87e4f096e88de5b14b185594d171d0/7ea5ff7c0e117ee8-f5/s250x400/d52002b2869e8fbe6c806982ae8c839d24e79c59.jpg"],
+
+["series", ["Mr. Bean"], ["1990", "1995"], [["2026 12 31", "S1E7-E9"]], 0, ["eng"], ["comedy", "family"], ["bini", "syl", "je"], ["YouTube", "ongoing"], ["Rowan Atkinson", "Richard Curtis"], ["Rowan Atkinson"], "https://64.media.tumblr.com/98d68f6f53c113b7e15996bab149e3c1/4bafaf07af2ee0d8-02/s250x400/74775e75cd34e5806ccbc401fb8d1ea3dbab4533.jpg"]
 
 	/*
 ,
