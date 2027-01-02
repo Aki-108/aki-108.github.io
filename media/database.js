@@ -285,17 +285,17 @@ var database = [
 	        
 ["film", ["Harry Potter and the Chamber of Secrets", "Harry Potter und die Kammer des Schreckens"], "2002", ["2015 09 11", "2017 08 04", "2020 04 10", "2024 03 29", "2025 12 07"], 8, ["ger", "eng"], ["adventure", "family", "fantasy"], [], ["Harry Potter", "Netflix"], ["Chris Columbus"], ["Daniel Radcliffe", "Rupert Grint", "Emma Watson", "Fiona Shaw", "Harry Melling", "Toby Jones", "Bonnie Wright", "Tom Felton", "Matthew Lewis", "David Bradley", "Richard Griffiths", "Alan Rickman", "Jason Isaacs", "Warwick Davis"], "https://49.media.tumblr.com/5e740d07e42297613a9195a341579b76/tumblr_o0sv2mr1Jk1v2s5upo1_250.jpg"],
 	        
-["film", ["Harry Potter and the Prisoner of Azkaban", "Harry Potter und der Gefangene von Askaban"], "2004", ["2015 10 10", "2020 04 11", "2024 03 29", ["2025 12 07", "2025 12 08"]], 8, ["ger", "eng"], ["adventure", "family", "fantasy"], [], ["Harry Potter", "Netflix"], ["Alfonso Cuarón"], ["Daniel Radcliffe", "Fiona Shaw", "Harry Melling", "Rupert Grint", "Emma Watson", "Bonnie Wright", "David Bradley", "Matthew Lewis", "Tom Felton", "Timothy Spall", "David Thewlis", "Richard Griffiths", "Alan Rickman", "Warwick Davis"], "https://66.media.tumblr.com/ccc4f0131595f22c3f74355a0ca536d4/tumblr_ppxzmkT5Vj1v2s5upo1_250.jpg"],
+["film", ["Harry Potter and the Prisoner of Azkaban", "Harry Potter und der Gefangene von Askaban"], "2004", ["2015 10 10", "2020 04 11", "2024 03 29", ["2025 12 07", "2025 12 08"]], 8, ["ger", "eng"], ["adventure", "family", "fantasy"], [], ["Harry Potter", "Netflix"], ["Alfonso Cuarón"], ["Daniel Radcliffe", "Fiona Shaw", "Harry Melling", "Rupert Grint", "Emma Watson", "Bonnie Wright", "David Bradley", "Matthew Lewis", "Tom Felton", "Timothy Spall", "David Thewlis", "Richard Griffiths", "Alan Rickman", "Warwick Davis", "Emma Thompson"], "https://66.media.tumblr.com/ccc4f0131595f22c3f74355a0ca536d4/tumblr_ppxzmkT5Vj1v2s5upo1_250.jpg"],
 	        
 ["film", ["Harry Potter and the Goblet of Fire", "Harry Potter und der Feuerkelch"], "2005", ["2015 10 15", "2017 08 06", "2020 04 19", "2024 03 30", ["2025 12 08", "2025 12 09"]], 7, ["ger", "eng"], ["adventure", "family", "fantasy"], ["bini", "syl"], ["Harry Potter", "Netflix"], ["Mike Newell"], ["David Tennant", "Daniel Radcliffe", "Emma Watson", "Rupert Grint", "Bonnie Wright", "Robert Pattinson", "Tom Felton", "Matthew Lewis", "David Bradley", "Timothy Spall", "Alan Rickman", "Ralph Fiennes", "Jason Isaacs", "Warwick Davis"], "https://66.media.tumblr.com/914b2ae8eeaf9f949494cc727b8cd1b3/tumblr_ppxzshcSUS1v2s5upo1_250.jpg"],
 	        
-["film", ["Harry Potter and the Order of the Phoenix", "Harry Potter und der Orden des Phönix"], "2007", ["2015 10 18", "2017 08 08", "2020 05 04", "2024 03 30", ["2025 12 09", "2025 12 10"]], 8, ["ger", "eng"], ["action", "adventure", "fantasy"], ["bini"], ["Harry Potter", "Netflix"], ["David Yates"], ["Robert Pattinson", "Emma Watson", "Rupert Grint", "Bonnie Wright", "Tom Felton", "Matthew Lewis", "David Bradley", "Helena Bonham Carter", "Daniel Radcliffe", "Harry Melling", "Fiona Shaw", "Evanna Lynch", "Timothy Spall", "David Thewlis", "Richard Griffiths", "Alan Rickman", "Ralph Fiennes", "Jason Isaacs", "Warwick Davis"], "https://66.media.tumblr.com/8aa503970211b4b13fd18eed66ac70b1/tumblr_pvntch53YQ1v2s5upo1_250.jpg"],
+["film", ["Harry Potter and the Order of the Phoenix", "Harry Potter und der Orden des Phönix"], "2007", ["2015 10 18", "2017 08 08", "2020 05 04", "2024 03 30", ["2025 12 09", "2025 12 10"]], 8, ["ger", "eng"], ["action", "adventure", "fantasy"], ["bini"], ["Harry Potter", "Netflix"], ["David Yates"], ["Robert Pattinson", "Emma Watson", "Rupert Grint", "Bonnie Wright", "Tom Felton", "Matthew Lewis", "David Bradley", "Helena Bonham Carter", "Daniel Radcliffe", "Harry Melling", "Fiona Shaw", "Evanna Lynch", "Timothy Spall", "David Thewlis", "Richard Griffiths", "Alan Rickman", "Ralph Fiennes", "Jason Isaacs", "Warwick Davis", "Emma Thompson"], "https://66.media.tumblr.com/8aa503970211b4b13fd18eed66ac70b1/tumblr_pvntch53YQ1v2s5upo1_250.jpg"],
 	        
 ["film", ["Harry Potter and the Half-Blood Prince", "Harry Potter und der Halbblutprinz"], "2009", ["2015 10 21", "2020 05 16", "2024 03 31", ["2025 12 10", "2025 12 11"]], 7, ["ger", "eng"], ["action", "adventure", "fantasy"], ["bini"], ["Harry Potter", "Netflix"], ["David Yates"], ["Daniel Radcliffe", "Bonnie Wright", "Rupert Grint", "Emma Watson", "Helena Bonham Carter", "Tom Felton", "David Bradley", "Matthew Lewis", "Evanna Lynch", "Timothy Spall", "David Thewlis", "Jim Broadbent", "Anna Shaffer", "Alan Rickman", "Helen McCrory", "Ralph Ineson", "Jason Isaacs", "Warwick Davis"], "https://66.media.tumblr.com/0d1ae9d827f91b1c56e4ce9aa3e56463/tumblr_pwf7x3nXGP1v2s5upo1_250.jpg"],
 	        
 ["film", ["Harry Potter and the Deathly Hallows: Part 1", "Harry Potter und die Heiligtümer des Todes - Teil 1"], "2010", ["2015 10 22", "2020 06 21", "2024 03 31", "2025 12 11"], 8, ["ger", "eng"], ["adventure", "family", "fantasy"], ["bini"], ["Harry Potter", "Netflix"], ["David Yates"], ["Bill Nighy", "Emma Watson", "Harry Melling", "Daniel Radcliffe", "Bonnie Wright", "Rupert Grint", "Fiona Shaw", "Helena Bonham Carter", "Tom Felton", "Evanna Lynch", "Matthew Lewis", "Timothy Spall", "David Thewlis", "Domhnall Gleeson", "Ciarán Hinds", "Anna Shaffer", "Jamie Campbell Bower", "Alan Rickman", "Ralph Fiennes", "Hebe Beardsall", "Helen McCrory", "John Hurt", "Ralph Ineson", "Jason Isaacs", "Warwick Davis"], "https://66.media.tumblr.com/0d3ca130fc2bb52f85b0fbb124e53a08/tumblr_pwf7zg59X81v2s5upo1_250.jpg"],
 	        
-["film", ["Harry Potter and the Deathly Hallows: Part 2", "Harry Potter und die Heiligtümer des Todes - Teil 2"], "2011", ["2015 10 27", "2020 06 22", "2024 04 01", "2025 12 12"], 8, ["ger", "eng"], ["adventure", "drama", "fantasy"], ["bini"], ["Harry Potter", "Netflix"], ["David Yates"], ["Daniel Radcliffe", "Rupert Grint", "Emma Watson", "Evanna Lynch", "Helena Bonham Carter", "Tom Felton", "Matthew Lewis", "Bonnie Wright", "David Bradley", "Timothy Spall", "David Thewlis", "Richard Griffiths", "Domhnall Gleeson", "Jim Broadbent", "Bertie Gilbert", "Anna Shaffer", "Alan Rickman", "Ralph Fiennes", "Hebe Beardsall", "Helen McCrory", "John Hurt", "Ralph Ineson", "Jason Isaacs", "Warwick Davis"], "https://66.media.tumblr.com/65fb7bf305be439f86267538404cf805/tumblr_pwko808afN1v2s5upo1_250.jpg"],
+["film", ["Harry Potter and the Deathly Hallows: Part 2", "Harry Potter und die Heiligtümer des Todes - Teil 2"], "2011", ["2015 10 27", "2020 06 22", "2024 04 01", "2025 12 12"], 8, ["ger", "eng"], ["adventure", "drama", "fantasy"], ["bini"], ["Harry Potter", "Netflix"], ["David Yates"], ["Daniel Radcliffe", "Rupert Grint", "Emma Watson", "Evanna Lynch", "Helena Bonham Carter", "Tom Felton", "Matthew Lewis", "Bonnie Wright", "David Bradley", "Timothy Spall", "David Thewlis", "Richard Griffiths", "Domhnall Gleeson", "Jim Broadbent", "Bertie Gilbert", "Anna Shaffer", "Alan Rickman", "Ralph Fiennes", "Hebe Beardsall", "Helen McCrory", "John Hurt", "Ralph Ineson", "Jason Isaacs", "Warwick Davis", "Emma Thompson"], "https://66.media.tumblr.com/65fb7bf305be439f86267538404cf805/tumblr_pwko808afN1v2s5upo1_250.jpg"],
 	        
 ["film", ["Up", "Oben"], "2009", ["2018 09 02"], 6, ["ger"], ["animation", "adventure"], ["syl"], [], ["Pete Docter", "Bob Peterson"], [], "https://66.media.tumblr.com/b9a91f5e56a47e9548d83ba23197594e/a4d1b298889a6619-5c/s250x400/3ca8114b46862cafb0c42443333f7f9fb0b5965f.jpg"],
 	        
@@ -888,7 +888,7 @@ var database = [
 	        
 ["film", ["Freaky Friday", "Freaky Friday - Ein voll verrückter Freitag"], "2003", ["2016 08 25"], 7, ["ger"], ["comedy", "family", "music"], [], [], ["Mark Waters"], ["Mark Harmon", "Stephen Tobolowsky", "Lindsay Lohan", "Jamie Lee Curtis"], "https://68.media.tumblr.com/3b60ed12f22ca201b3ceb0e3f32bc77b/tumblr_ochc8xXkiT1v2s5upo1_250.jpg"],
 	        
-["film", ["The Boat That Rocked", "Radio Rock Revolution"], "2009", ["2016 08 21"], 10, ["ger"], ["comedy", "drama", "music"], [], [], ["Richard Curtis"], ["Philip Seymour Hoffman", "Bill Nighy", "Nick Frost", "Talulah Riley", "Poppy Delevingne", "Tom Sturridge"], "https://66.media.tumblr.com/bf1e8c5bd9fe2a32ca038d73cc485315/tumblr_oca1x7IiK21v2s5upo1_250.jpg"],
+["film", ["The Boat That Rocked", "Radio Rock Revolution"], "2009", ["2016 08 21"], 10, ["ger"], ["comedy", "drama", "music"], [], [], ["Richard Curtis"], ["Philip Seymour Hoffman", "Bill Nighy", "Nick Frost", "Talulah Riley", "Poppy Delevingne", "Tom Sturridge", "Emma Thompson"], "https://66.media.tumblr.com/bf1e8c5bd9fe2a32ca038d73cc485315/tumblr_oca1x7IiK21v2s5upo1_250.jpg"],
 	        
 ["film", ["Inception"], "2010", ["2016 08 21", "2017 04 11", "2022 02 02", "2024 12 25"], 10, ["ger"], ["action", "adventure", "sci-fi"], [], ["fav", "Netflix"], ["Christopher Nolan"], ["Leonardo DiCaprio", "Joseph Gordon-Levitt", "Elliot Page", "Tom Hardy", "Marion Cotillard", "Pete Postlethwaite", "Michael Caine", "Talulah Riley", "Lukas Haas", "Ken Watanabe", "Cillian Murphy"], "https://66.media.tumblr.com/2f08ef49b7a55d03cd39e0311d41ddc7/tumblr_oc9otorDMl1v2s5upo1_250.jpg"],
 	        
@@ -986,7 +986,7 @@ var database = [
 	        
 ["film", ["The Falling"], "2014", ["2016 01 29"], 8, ["ger"], ["drama", "mystery"], [], [], ["Carol Morley"], ["Maisie Williams", "Florence Pugh", "Ellie Bamber"], "https://49.media.tumblr.com/2ea7f2b5367a91d098bd3d5b679f099c/tumblr_o1q7miQoB91v2s5upo1_250.jpg"],
 	        
-["film", ["Burnt", "Im Rausch der Sterne"], "2015", ["2016 01 20"], 5, ["ger"], ["comedy", "drama"], ["syl"], ["Kino"], ["John Wells"], ["Bradley Cooper", "Daniel Brühl", "Omar Sy", "Uma Thurman", "Lily James", "Alicia Vikander"], "https://40.media.tumblr.com/e7aff9b959e9260c6daeb477d8b1b965/tumblr_o1bafkydum1v2s5upo1_250.jpg"],
+["film", ["Burnt", "Im Rausch der Sterne"], "2015", ["2016 01 20"], 5, ["ger"], ["comedy", "drama"], ["syl"], ["Kino"], ["John Wells"], ["Bradley Cooper", "Daniel Brühl", "Omar Sy", "Uma Thurman", "Lily James", "Alicia Vikander", "Emma Thompson"], "https://40.media.tumblr.com/e7aff9b959e9260c6daeb477d8b1b965/tumblr_o1bafkydum1v2s5upo1_250.jpg"],
 	        
 ["film", ["House of Flying Daggers", "House of Flying Daggers", "Shi mian mai fu"], "2004", ["2016 01 16"], 6, ["eng"], ["action", "adventure"], [], [], ["Yimou Zhang"], ["Ziyi Zhang"], "https://37.media.tumblr.com/7faec558c3eb0e837a5f8065fd210b2c/tumblr_o1245d69he1v2s5upo1_250.jpg"],
 	        
@@ -1262,13 +1262,13 @@ var database = [
 	        
 ["film", ["Resident Evil"], "2002", ["2016 05 17"], 8, ["ger"], ["action", "horror"], [], ["Resident Evil"], ["Paul W.S. Anderson"], ["Milla Jovovich", "Michelle Rodriguez", "Heike Makatsch", "Jason Isaacs"], "https://68.media.tumblr.com/30a629ad38171e2f1328a705820e7a59/tumblr_o7ha4kM0VN1v2s5upo1_250.jpg"],
 	        
-["film", ["Resident Evil: Apocalypse"], "2004", ["2016 05 18"], 8, ["ger"], ["action", "horror"], [], ["Resident Evil"], ["Alexander Witt"], ["Milla Jovovich", "Jared Harris", "Iain Glen"], "https://68.media.tumblr.com/74b3bd9b1e5ea10546f82246f8db8486/tumblr_o7dquiGTOf1v2s5upo1_250.jpg"],
+["film", ["Resident Evil: Apocalypse"], "2004", ["2016 05 18"], 8, ["ger"], ["action", "horror"], [], ["Resident Evil"], ["Alexander Witt"], ["Milla Jovovich", "Jared Harris", "Iain Glen", "Sienna Guillory"], "https://68.media.tumblr.com/74b3bd9b1e5ea10546f82246f8db8486/tumblr_o7dquiGTOf1v2s5upo1_250.jpg"],
 	        
 ["film", ["Resident Evil: Extinction"], "2007", ["2016 05 20"], 8, ["ger"], ["action", "horror"], [], ["Resident Evil"], ["Russell Mulcahy"], ["Milla Jovovich", "Iain Glen", "Jason O'Mara"], "https://68.media.tumblr.com/01cba57bbafa5401ff6e0364fd264942/tumblr_o7he6dAvhd1v2s5upo1_250.jpg"],
 	        
-["film", ["Resident Evil: Afterlife"], "2010", ["2016 05 22"], 8, ["ger"], ["action", "horror"], [], ["Resident Evil"], ["Paul W.S. Anderson"], ["Milla Jovovich"], "https://68.media.tumblr.com/0379678b089cac47253be929ce11389d/tumblr_o7kvnp6QsR1v2s5upo1_250.jpg"],
+["film", ["Resident Evil: Afterlife"], "2010", ["2016 05 22"], 8, ["ger"], ["action", "horror"], [], ["Resident Evil"], ["Paul W.S. Anderson"], ["Milla Jovovich", "Sienna Guillory"], "https://68.media.tumblr.com/0379678b089cac47253be929ce11389d/tumblr_o7kvnp6QsR1v2s5upo1_250.jpg"],
 	        
-["film", ["Resident Evil: Retribution"], "2012", ["2016 05 25"], 8, ["ger"], ["action", "horror"], [], ["Resident Evil"], ["Paul W.S. Anderson"], ["Milla Jovovich", "Kevin Durand"], "https://68.media.tumblr.com/49b938188ffd8e03c02329cce7bddf28/tumblr_o7u9thZguG1v2s5upo1_250.jpg"],
+["film", ["Resident Evil: Retribution"], "2012", ["2016 05 25"], 8, ["ger"], ["action", "horror"], [], ["Resident Evil"], ["Paul W.S. Anderson"], ["Milla Jovovich", "Kevin Durand", "Sienna Guillory"], "https://68.media.tumblr.com/49b938188ffd8e03c02329cce7bddf28/tumblr_o7u9thZguG1v2s5upo1_250.jpg"],
 	        
 ["film", ["Laggies", "Grow Up!? - Erwachsen werd' ich später"], "2014", ["2016 05 28"], 7, ["ger"], ["comedy", "drama"], [], [], ["Lynn Shelton"], ["Keira Knightley", "Jeff Garlin", "Chloë Grace Moretz", "Sam Rockwell", "Kaitlyn Dever", "Ellie Kemper", "Dylan Arnold"], "https://68.media.tumblr.com/029332ab558404bc2721c93c84d88730/tumblr_o7wh4hPXdb1v2s5upo1_250.jpg"],
 	        
@@ -1294,7 +1294,7 @@ var database = [
 	        
 ["film", ["The Curse of the Were-Rabbit", "Wallace & Gromit: The Curse of the Were-Rabbit"], "2005", ["2018 12 31"], 7, ["ger"], ["animation", "adventure"], ["bini", "je", "syl"], ["Wallace & Gromit", "Netflix"], ["Steve Box", "Nick Park"], [], "https://66.media.tumblr.com/59b787795933b4e3beffe681c760c499/c52e2afd454d86d4-a2/s250x400/e9dcf4f9fe4970b0372a3ff484186ba7e9dc555c.jpg"],
 	        
-["film", ["Nanny McPhee", "Eine zauberhafte Nanny"], "2005", ["2018 09 18"], 6, ["ger"], ["comedy", "family"], ["bini"], ["Netflix"], ["Kirk Jones"], ["Colin Firth", "Thomas Brodie-Sangster", "Adam Godley"], "https://66.media.tumblr.com/bb9eff003493e7c9a7ea7f2a0cdd7eea/6f75485fa561d4ff-68/s250x400/9a3068debcdcaa98d16c6816eab43ebb8545d428.jpg"],
+["film", ["Nanny McPhee", "Eine zauberhafte Nanny"], "2005", ["2018 09 18"], 6, ["ger"], ["comedy", "family"], ["bini"], ["Netflix"], ["Kirk Jones"], ["Colin Firth", "Thomas Brodie-Sangster", "Adam Godley", "Emma Thompson"], "https://66.media.tumblr.com/bb9eff003493e7c9a7ea7f2a0cdd7eea/6f75485fa561d4ff-68/s250x400/9a3068debcdcaa98d16c6816eab43ebb8545d428.jpg"],
 	        
 ["film", ["The Package"], "2018", ["2018 09 05"], 6, ["ger"], ["comedy", "thriller"], ["bini"], ["Netflix"], ["Jake Szymanski"], ["Daniel Doheny", "Mary Holland"], "https://66.media.tumblr.com/7622b740247f1a4c1b7dd85dfb794b78/6dac7a859b43c095-c7/s250x400/83db237d3ffce0cf27ffac155064d057bb6f89e7.jpg"],
 	        
@@ -1698,7 +1698,7 @@ var database = [
 
 ["film", ["Seven Years in Tibet", "Sieben Jahre in Tibet"], "1997", ["2021 01 15"], 6, ["ger"], ["adventure", "biography", "war", "history"], [], ["Netflix"], ["Jean-Jacques Annaud"], ["Brad Pitt", "David Thewlis", "BD Wong"], "https://64.media.tumblr.com/cc17db779107d0f352635dd66cbb836c/de3f13db62a0d239-4f/s250x400/33cfa36fb11efec9467dd78071eb8a6f5f1dada0.jpg"],
 
-["series", ["Lupin"], ["2021", ""], [["2021 01 15", "S1"], ["2021 06 11", "2021 06 15", "S2"], ["2023 10 10", "2023 10 11", "S3"]], 8, ["ger"], ["action", "crime"], [], ["Netflix", "ongoing"], ["George Kay", "François Uzan", "Florent Meyer"], ["Omar Sy"], "https://64.media.tumblr.com/13329024a3f2db9b2cd874c63b0cb1c1/355aa3eb0ea4d2e7-b2/s250x400/2c7e5cfd6c3a5f1eea65d50f0b04404e8ad66338.jpg"],
+["series", ["Lupin"], ["2021", ""], [["2021 01 15", "S1"], ["2021 06 11", "2021 06 15", "S2"], ["2023 10 10", "2023 10 11", "S3"], ["2027 01 01", "", "S4"]], 8, ["ger"], ["action", "crime"], [], ["Netflix", "watching"], ["George Kay", "François Uzan", "Florent Meyer"], ["Omar Sy"], "https://64.media.tumblr.com/13329024a3f2db9b2cd874c63b0cb1c1/355aa3eb0ea4d2e7-b2/s250x400/2c7e5cfd6c3a5f1eea65d50f0b04404e8ad66338.jpg"],
 
 ["film", ["Ni no Kuni"], "2019", ["2021 01 15"], 5, ["ger"], ["anime", "action"], [], ["Netflix"], ["Yoshiyuki Momose"], [], "https://64.media.tumblr.com/9c6cac0c01db052e626942361741ed45/22ad2c7cc4e364ae-b2/s250x400/9f0da76df04a1f30c108bc5928f5b4e99e6349ba.jpg"],
 
@@ -1728,7 +1728,7 @@ var database = [
 
 ["film", ["The Secret Life of Bees", "Die Bienenhüterin"], "2008", ["2021 02 19"], 8, ["ger"], ["drama"], [], ["Netflix"], ["Gina Prince-Bythewood"], ["Dakota Fanning", "Joe Chrest", "Cathy Cavadini", "Amad Jackson", "Sophie Okonedo", "Paul Bettany", "Queen Latifah"], "https://64.media.tumblr.com/9159d7f8341741ca325ac43e73414cce/48b363066c6a6bcf-3d/s250x400/87d909506a6edfcffd75105ee08f32d488cdb3d3.jpg"],
 
-["film", ["I am Legend"], "2007", [["2021 02 19", "2021 02 20"]], 7, ["ger"], ["action", "adventure"], [], ["Netflix"], ["Francis Lawrence"], ["Will Smith", "Alice Braga"], "https://64.media.tumblr.com/cd24f6f796edf4e2ae78934e3cf7fc4a/238a9a623dd81a4e-6c/s250x400/f43c63268b0aca0a5aa3b38235a9a2dc6c116ded.jpg"],
+["film", ["I am Legend"], "2007", [["2021 02 19", "2021 02 20"]], 7, ["ger"], ["action", "adventure"], [], ["Netflix"], ["Francis Lawrence"], ["Will Smith", "Alice Braga", "Emma Thompson"], "https://64.media.tumblr.com/cd24f6f796edf4e2ae78934e3cf7fc4a/238a9a623dd81a4e-6c/s250x400/f43c63268b0aca0a5aa3b38235a9a2dc6c116ded.jpg"],
 
 ["film", ["The Wandering Earth", "Die wandernde Erde", "Liu lang di qiu"], "2019", ["2021 02 27"], 3, ["eng"], ["action", "sci-fi"], [], ["Netflix"], ["Frant Gwo"], [], "https://64.media.tumblr.com/9d8ddf9b3ad53e45369584426525f3a2/3847bc867dc4a949-25/s250x400/08c3647ab7a8419e910311f0d53a5d437ad8b264.jpg"],
 
@@ -2453,7 +2453,7 @@ var database = [
 
 ["film", ["About a Girl"], "2014", ["2022 12 18"], 8, ["ger"], ["comedy", "drama"], [], ["Netflix"], ["Mark Monheim"], ["Heike Makatsch", "Katharina Spiering", "Jasna Fritzi Bauer"], "https://64.media.tumblr.com/bd65711cc46879faa7d65b11ee6833b7/a79aa342df23862c-0e/s250x400/96658ce7ea5d9f97d795fca55a7fdf618b6ccb6d.jpg"],
 
-["film", ["Roald Dahl's Matilda the Musical", "Matilda - Das Musical"], "2022", ["2022 12 25"], 6, ["eng"], ["comedy", "musical"], [], ["Netflix"], ["Matthew Warchus"], ["James Dryden", "Stephen Graham"], "https://64.media.tumblr.com/a099fea054157faaa164449f636e8a64/2f7a2a30ed9c4047-9e/s250x400/07084a68c1b0ebdb5a8a1f6c936da80d155ec175.jpg"],
+["film", ["Roald Dahl's Matilda the Musical", "Matilda - Das Musical"], "2022", ["2022 12 25"], 6, ["eng"], ["comedy", "musical"], [], ["Netflix"], ["Matthew Warchus"], ["James Dryden", "Stephen Graham", "Emma Thompson"], "https://64.media.tumblr.com/a099fea054157faaa164449f636e8a64/2f7a2a30ed9c4047-9e/s250x400/07084a68c1b0ebdb5a8a1f6c936da80d155ec175.jpg"],
 
 ["film", ["Plan B"], "2021", ["2022 12 30"], 5, ["ger"], ["comedy"], [], ["Disney+"], ["Natalie Morales"], ["Timothy Granaderos", "Michael Provost", "Gus Birney"], "https://64.media.tumblr.com/a4332cf7ea21ef932644cd9d1ea64ffd/dd4341f0d64173dd-95/s250x400/656744220fee6626163e0c064d669318536f5fbf.jpg"],
 
@@ -3128,7 +3128,7 @@ var database = [
 
 ["film", ["Ready or Not", "Ready or Not - Auf die Plätze, fertig, tot"], "2019", ["2024 11 23"], 6, ["ger"], ["action", "comedy"], [], ["Netflix"], ["Matt Bettinelli-Olpin", "Tyler Gillett"], ["Samara Weaving", "Adam Brody", "Mark O'Brien", "Andie MacDowell"], "https://64.media.tumblr.com/faffa3a2bf63f464d4e1c515fba7c0db/0c94abed1d8fc552-f6/s250x400/d5d6fff65788d7e4aab158f342ef64a06c0fb3ea.jpg"],
 
-["film", ["Effie Gray"], "2014", ["2024 11 23"], 4, ["ger"], ["biography", "drama"], [], ["Netflix"], ["Richard Laxton"], ["Dakota Fanning", "Tom Sturridge"], "https://64.media.tumblr.com/26106db1edba7df61d876c369d40ceee/2b2d68aed4fcd2b0-73/s250x400/4e34b6470e4fa1b644fd0657d48d078cbe4a9a38.jpg"],
+["film", ["Effie Gray"], "2014", ["2024 11 23"], 4, ["ger"], ["biography", "drama"], [], ["Netflix"], ["Richard Laxton"], ["Dakota Fanning", "Tom Sturridge", "Emma Thompson"], "https://64.media.tumblr.com/26106db1edba7df61d876c369d40ceee/2b2d68aed4fcd2b0-73/s250x400/4e34b6470e4fa1b644fd0657d48d078cbe4a9a38.jpg"],
 
 ["film", ["Moonshot", "Liftoff - Mit dir zum Mars"], "2022", ["2024 11 23"], 5, ["ger"], ["comedy", "romance"], [], ["Netflix"], ["Christopher Winterbauer"], ["Zach Braff", "Emily Rudd", "Cole Sprouse", "Lukas Gage"], "https://64.media.tumblr.com/36883c67dfdbe7a0abf2a2b820a8805b/0e614a67411150c8-39/s250x400/90f675c9bfc23635ae66c17604e0ef23e9bd3b76.jpg"],
 
@@ -3326,7 +3326,7 @@ var database = [
 
 ["series", ["Death Note"], ["2006", "2007"], [["2025 07 28", "2025 10 27", "S1"]], 9, ["ger"], ["anime", "fantasy", "crime"], ["bini", "nico"], [], [], [], "https://64.media.tumblr.com/bffd94070fa98e35e28ced791a5a8a34/aebfc924420d61ee-11/s250x400/a0650aae9f6d0ca73c65b9b4611f7396025c491d.jpg"],
 
-["film", ["Dolittle"], "2020", ["2025 08 05"], 6, ["ger"], ["adventure", "comedy", "family"], [], ["Netflix"], ["Stephen Gaghan"], ["Robert Downey Jr.", "Michael Sheen", "Jim Broadbent", "Jessie Buckley", "Ralph Ineson"], "https://64.media.tumblr.com/b7cb5c6e4f9046f5759df7f0083b4945/b2c3cbe8d8937e82-45/s250x400/375208012fdb4cd34e1dbaa3a3bc8e55233ddb6e.jpg"],
+["film", ["Dolittle", "Die fantastische Reise des Dr. Dolittle"], "2020", ["2025 08 05"], 6, ["ger"], ["adventure", "comedy", "family"], [], ["Netflix"], ["Stephen Gaghan"], ["Robert Downey Jr.", "Michael Sheen", "Jim Broadbent", "Jessie Buckley", "Ralph Ineson"], "https://64.media.tumblr.com/b7cb5c6e4f9046f5759df7f0083b4945/b2c3cbe8d8937e82-45/s250x400/375208012fdb4cd34e1dbaa3a3bc8e55233ddb6e.jpg"],
 
 ["film", ["Megamind"], "2010", ["2025 08 07"], 7, ["ger"], ["animation", "action", "comedy"], [], ["Netflix"], ["Tom McGrath"], [], "https://64.media.tumblr.com/40ddb95c3e759e834470f1a49039ef17/164a69060499559d-f2/s250x400/0bbae404d364c299990f0df423a958e806446b20.jpg"],
 
@@ -4046,7 +4046,11 @@ var database = [
 
 ["series", ["Ghost Stories", "Ghost Stories in School", "Gakkô no kaidan"], ["2000", "2001"], [["2026 12 30", "", "S1"]], 0, ["ger"], ["anime", "comedy", "fantasy", "mystery", "supernatural"], ["bini", "nico"], ["YouTube", "watching"], [], [], "https://64.media.tumblr.com/8a87e4f096e88de5b14b185594d171d0/7ea5ff7c0e117ee8-f5/s250x400/d52002b2869e8fbe6c806982ae8c839d24e79c59.jpg"],
 
-["series", ["Mr. Bean"], ["1990", "1995"], [["2026 12 31", "S1E7-E9"]], 0, ["eng"], ["comedy", "family"], ["bini", "syl", "je"], ["YouTube", "ongoing"], ["Rowan Atkinson", "Richard Curtis"], ["Rowan Atkinson"], "https://64.media.tumblr.com/98d68f6f53c113b7e15996bab149e3c1/4bafaf07af2ee0d8-02/s250x400/74775e75cd34e5806ccbc401fb8d1ea3dbab4533.jpg"]
+["series", ["Mr. Bean"], ["1990", "1995"], [["2026 12 31", "S1E7-E9"]], 0, ["eng"], ["comedy", "family"], ["bini", "syl", "je"], ["YouTube", "ongoing"], ["Rowan Atkinson", "Richard Curtis"], ["Rowan Atkinson"], "https://64.media.tumblr.com/98d68f6f53c113b7e15996bab149e3c1/4bafaf07af2ee0d8-02/s250x400/74775e75cd34e5806ccbc401fb8d1ea3dbab4533.jpg"],
+
+["audiobook", ["Die drei ??? 154: Botschaft aus der Unterwelt"], "2011", [["2027 01 01", ""]], 0, ["ger"], ["crime"], [], ["YouTube", "Die drei Fragezeichen", "watching"], ["Kari Erlhoff"], ["Oliver Rohrbeck", "Jens Wawrczeck", "Andreas Fröhlich"], "https://64.media.tumblr.com/62483c860afa280e68cf940698077359/614715ebb825965e-a6/s250x400/0a41a458ffb73af8746109289a687579c2bb4e7e.jpg"],
+
+["film", ["Love Actually", "Tatsächlich... Liebe"], "2003", ["2027 01 01"], 5, ["ger"], ["comedy", "romance"], [], ["Netflix"], ["Richard Curtis"], ["Bill Nighy", "Colin Firth", "Liam Neeson", "Sienna Guillory", "Emma Thompson", "Heike Makatsch", "Martin Freeman", "Chiwetel Ejiofor", "Keira Knightley", "Hugh Grant", "Laura Linney", "Thomas Brodie-Sangster", "Alan Rickman", "Rodrigo Santoro", "Rowan Atkinson", "Adam Godley"], "https://64.media.tumblr.com/8ec50037a9fa91c68105d0863389f59c/d1a33abfd6d1d144-1b/s250x400/e1a9449ad1867ad6d39f7aedb52ace1f9fa3b61e.jpg"]
 
 	/*
 ,
